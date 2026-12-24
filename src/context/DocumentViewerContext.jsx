@@ -5,13 +5,14 @@ const DocumentViewerContext = createContext(null);
 
 /**
  * Lets any component open a document in the pop-up viewer:
- * openDocument(documentId) for a Cabinet document, openPdf(url, title) for any other PDF.
+ * openDocument(documentId) for a Cabinet document, openPdf(url, title, newTabUrl) for any other PDF.
+ * newTabUrl: what the "open in a new tab" link opens, if not the same PDF.
  */
 export function DocumentViewerProvider({ children }) {
   const [openedDocument, setOpenedDocument] = useState(null);
   const value = {
     openDocument: (documentId) => setOpenedDocument({ documentId }),
-    openPdf: (pdfUrl, pdfTitle) => setOpenedDocument({ pdfUrl, pdfTitle }),
+    openPdf: (pdfUrl, pdfTitle, newTabUrl) => setOpenedDocument({ pdfUrl, pdfTitle, newTabUrl }),
   };
 
   return (

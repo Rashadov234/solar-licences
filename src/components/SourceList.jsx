@@ -20,7 +20,10 @@ export default function SourceList({ ids, isStacked = false }) {
 
 const isPdf = (url) => new URL(url).pathname.toLowerCase().endsWith('.pdf');
 
-/** A source opens in the document viewer (a PDF does too), on its own website, or not at all. */
+/**
+ * A source opens in the document viewer, on its own website, or not at all.
+ * A PDF opens in the viewer too: its own file (pdf) if it has one, with url kept for the new-tab link.
+ */
 function SourceItem({ source }) {
   const { openDocument, openPdf } = useDocumentViewer();
   const isMedia = source.kind === 'media';
@@ -29,7 +32,7 @@ function SourceItem({ source }) {
       <i className={`source-dot ${isMedia ? '' : 'source-dot--official'}`} />
       <span className="source-name">
         <Translated text={source.name} />
-        {!source.documentId && !source.url && (
+        {!source.documentId && !source.url && !source.pdf && (
           <>
             {' '}
             <Translated text={strings.copyHeld} />
@@ -50,12 +53,12 @@ function SourceItem({ source }) {
       </button>
     );
   }
-  if (source.url && isPdf(source.url)) {
+  if (source.pdf || (source.url && isPdf(source.url))) {
     return (
       <button
         type="button"
         className="source-item source-item--clickable"
-        onClick={() => openPdf(source.url, source.name)}
+        onClick={() => openPdf(source.pdf ?? source.url, source.name, source.url)}
       >
         {content}
       </button>

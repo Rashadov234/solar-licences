@@ -20,7 +20,7 @@ Wherever a file lists `sources`, each item is a key of `data/sources.json`.
 | `regions.json` | Regions with licences. `pricePerKwh` is in US cents, under the 2022 terms. |
 | `events.json` | `eventTypes`, in the order of the timeline filters. `events`, oldest first. `officialTextMissing`: we know of the event but did not find its official text. |
 | `decisions.json` | `decisions`: the Cabinet decisions we hold. `id` is also the file name of the scans (`public/pages/{id}-{page}.jpg`) and of the PDF (`{id}.pdf`). `missingDecisions`: decisions we know of but did not find. `knownFrom` names the source that tells us about each one. |
-| `sources.json` | Every source the page cites. `kind`: `official` (official document or website), `media` (media or third party) or `statement` (an official statement held by Gherbal, with no public link). `documentId` opens the document viewer. `url` opens an outside website. |
+| `sources.json` | Every source the page cites. `kind`: `official` (official document or website), `media` (media or third party) or `statement` (an official statement held by Gherbal, with no public link). `documentId` opens the document viewer. `url` opens an outside website, in the viewer if it is a PDF. `pdf`: a PDF of our own in `public/docs`, shown in the viewer instead of `url`; the viewer's "open in a new tab" link still opens `url`. |
 | `funnel.json` | The funnel stages, from the 2017 replies to the plants producing power. |
 | `open-questions.json` | `missingDocuments`: official documents we did not find. `sourceDisagreements`: points on which the sources disagree. |
 | `sections.json` | Main sections, in page order. The `id` is also the link anchor, for example `#timeline`. |

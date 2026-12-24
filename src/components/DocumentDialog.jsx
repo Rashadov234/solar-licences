@@ -23,8 +23,15 @@ const SCAN_HEIGHT = 1244;
  * Its original PDF opens inside the same pop-up.
  * documentId: id of a decision in data/decisions.json, or "cabinet-statement-2022".
  * pdfUrl, pdfTitle: any other PDF, shown on its own.
+ * newTabUrl: what the "open in a new tab" link opens. Defaults to the PDF itself.
  */
-export default function DocumentDialog({ documentId, pdfUrl: otherPdfUrl, pdfTitle, onClose }) {
+export default function DocumentDialog({
+  documentId,
+  pdfUrl: otherPdfUrl,
+  pdfTitle,
+  newTabUrl,
+  onClose,
+}) {
   const { translate } = useLanguage();
   const dialogRef = useRef(null);
   const decision = decisionData.decisions.find(({ id }) => id === documentId);
@@ -96,7 +103,7 @@ export default function DocumentDialog({ documentId, pdfUrl: otherPdfUrl, pdfTit
               <Translated text={isShowingPdf ? content.scannedPages : content.originalPdf} />
             </button>
           )}
-          <a className="viewer-footer-link" href={pdfUrl} target="_blank" rel="noopener">
+          <a className="viewer-footer-link" href={newTabUrl ?? pdfUrl} target="_blank" rel="noopener">
             <Translated text={content.openInNewTab} /> ↗
           </a>
         </div>
