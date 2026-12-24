@@ -1,10 +1,18 @@
 {
-  "title": { "ar": "ما لا نستطيع إثباته بعد", "en": "What we cannot prove yet" },
+  "title": {
+    "ar": "ما لا نستطيع إثباته بعد",
+    "en": "What we cannot prove yet"
+  },
   "intro": {
     "ar": "إضافة إلى القرارات الأربعة الناقصة، لم نجد هذه الوثائق الرسمية. يتيح القانون 28/2017 طلبها من الإدارة المعنية.",
     "en": "Besides the four missing decisions, we did not find these official documents. Law 28/2017 allows anyone to request them from the administration concerned."
   },
-  "missingDecisionsLink": { "ar": "القرارات الناقصة", "en": "The missing decisions" },
-  "heldBy": { "ar": "الجهة المعنية: ", "en": "Who holds it: " },
-  "disagreementsTitle": { "ar": "حيث تتناقض المصادر", "en": "Where the sources disagree" }
+  "heldBy": {
+    "ar": "الجهة المعنية: ",
+    "en": "Who holds it: "
+  },
+  "disagreementsTitle": {
+    "ar": "حيث تتناقض المصادر",
+    "en": "Where the sources disagree"
+  }
 }

@@ -1,5 +1,6 @@
 import { LICENCE_COUNT, countsForYear } from '../licence-status.js';
 import content from '../content/components/year-readings.json';
+import { localHref } from '../navigation.js';
 import Translated from './Translated.jsx';
 import './YearReadings.css';
 
@@ -11,7 +12,7 @@ export default function YearReadings({ year }) {
   return (
     <div className="year-readings">
       {content.readings.map(({ countName, label, href }) => (
-        <ReadingCard key={countName} label={label} href={href} count={counts[countName]} />
+        <ReadingCard key={countName} label={label} href={localHref(href)} count={counts[countName]} />
       ))}
     </div>
   );

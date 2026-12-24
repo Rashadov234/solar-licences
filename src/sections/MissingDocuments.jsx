@@ -1,6 +1,5 @@
 import content from '../content/sections/missing-documents.json';
 import openQuestions from '../data/open-questions.json';
-import { sectionHref } from '../navigation.js';
 import Card, { CardColumns } from '../components/Card.jsx';
 import PageSection from '../components/PageSection.jsx';
 import SectionHeader, { SectionSubtitle } from '../components/SectionHeader.jsx';
@@ -10,15 +9,9 @@ import Translated from '../components/Translated.jsx';
 import './MissingDocuments.css';
 
 export default function MissingDocuments() {
-  const decisionsLink = (
-    <a className="button" href={sectionHref('decisions')}>
-      <Translated text={content.missingDecisionsLink} />
-    </a>
-  );
-
   return (
     <PageSection id="missing">
-      <SectionHeader title={content.title} intro={content.intro} aside={decisionsLink} />
+      <SectionHeader title={content.title} intro={content.intro} />
       <TileGrid>
         {openQuestions.missingDocuments.map((document) => (
           <Tile key={document.title.en} title={<Translated text={document.title} />} isMissing>

@@ -1,6 +1,6 @@
 import content from '../content/sections/hero.json';
 import pages from '../data/pages.json';
-import { pageLabel } from '../navigation.js';
+import { localHref, pageLabel } from '../navigation.js';
 import Translated from '../components/Translated.jsx';
 import './Hero.css';
 
@@ -19,7 +19,7 @@ export default function Hero() {
             <a
               key={shortcut.page}
               className="shortcut-card"
-              href={shortcut.page}
+              href={localHref(shortcut.page)}
               style={{ '--card-color': shortcut.color }}
             >
               <b className="shortcut-title">

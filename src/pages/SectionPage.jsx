@@ -1,6 +1,6 @@
 import content from '../content/pages/section-page.json';
 import { useLanguage } from '../context/LanguageContext.jsx';
-import { pageLabel } from '../navigation.js';
+import { localHref, pageLabel } from '../navigation.js';
 import { fill } from '../text.js';
 import Arrow from '../components/Arrow.jsx';
 import Translated from '../components/Translated.jsx';
@@ -21,7 +21,7 @@ export default function SectionPage({ page, children }) {
   return (
     <>
       <nav className="container crumbs" aria-label={translate(content.breadcrumb)}>
-        <a className="crumbs-back" href="/">
+        <a className="crumbs-back" href={localHref('/')}>
           <span aria-hidden="true">
             <Arrow isBack />
           </span>{' '}
@@ -29,7 +29,7 @@ export default function SectionPage({ page, children }) {
         </a>
         <ol>
           <li>
-            <a href="/">
+            <a href={localHref('/')}>
               <Translated text={content.home} />
             </a>
           </li>

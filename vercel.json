@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/:language(ar|en)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/:language(ar|en)/:path*",
+      "destination": "/index.html"
+    },
+    {
       "source": "/timeline",
       "destination": "/index.html"
     },
