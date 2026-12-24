@@ -20,6 +20,11 @@ export function sectionHref(sectionId) {
   return currentPath() === '/' ? `#${sectionId}` : `/#${sectionId}`;
 }
 
+/** Link to a licence's details, beside the map on the main page. */
+export function licenceHref(licenceId) {
+  return `${currentPath() === '/' ? '' : '/'}#licence-${licenceId}`;
+}
+
 /** Link to a year on the timeline page. */
 export function timelineYearHref(year) {
   return `${sectionHref('timeline')}#year-${year}`;

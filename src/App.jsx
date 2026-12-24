@@ -1,15 +1,15 @@
-import timelinePage from './content/pages/timeline.json';
-import { currentPath } from './navigation.js';
+import { currentPageSection } from './navigation.js';
 import { LanguageProvider } from './context/LanguageContext.jsx';
 import { SelectedLicenceProvider } from './context/SelectedLicenceContext.jsx';
 import { DocumentViewerProvider } from './context/DocumentViewerContext.jsx';
 import TopStrip from './components/TopStrip.jsx';
 import SectionNav from './components/SectionNav.jsx';
 import Footer from './components/Footer.jsx';
-import TimelinePage from './pages/TimelinePage.jsx';
+import SectionPage, { sectionPageTitle } from './pages/SectionPage.jsx';
 import Hero from './sections/Hero.jsx';
 import Funnel from './sections/Funnel.jsx';
 import KeyFigures from './sections/KeyFigures.jsx';
+import Timeline from './sections/Timeline.jsx';
 import NameChanges from './sections/NameChanges.jsx';
 import Decisions from './sections/Decisions.jsx';
 import MapAndCapacity from './sections/MapAndCapacity.jsx';
@@ -18,20 +18,29 @@ import Money from './sections/Money.jsx';
 import MissingDocuments from './sections/MissingDocuments.jsx';
 import Sources from './sections/Sources.jsx';
 
-/** The site has two pages: the main page, and the timeline at /timeline. */
+/** Sections with a page of their own. Their paths are set in data/sections.json. */
+const SECTION_PAGES = {
+  timeline: Timeline,
+  names: NameChanges,
+};
+
+/** The main page, or a section's own page, chosen from the address. */
 export default function App() {
-  const isTimelinePage = currentPath() === '/timeline';
+  const pageSection = currentPageSection();
+  const PageContent = pageSection && SECTION_PAGES[pageSection.id];
 
   return (
-    <LanguageProvider pageTitle={isTimelinePage ? timelinePage.pageTitle : undefined}>
+    <LanguageProvider pageTitle={PageContent ? sectionPageTitle(pageSection.id) : undefined}>
       <SelectedLicenceProvider>
         <DocumentViewerProvider>
           <TopStrip />
-          {isTimelinePage ? (
+          {PageContent ? (
             <>
               <SectionNav />
               <main>
-                <TimelinePage />
+                <SectionPage>
+                  <PageContent />
+                </SectionPage>
               </main>
             </>
           ) : (
@@ -40,7 +49,6 @@ export default function App() {
               <Funnel />
               <KeyFigures />
               <SectionNav />
-              <NameChanges />
               <Decisions />
               <MapAndCapacity />
               <Transfer />

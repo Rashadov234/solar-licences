@@ -3,6 +3,7 @@ import content from '../content/components/licence-history.json';
 import common from '../content/components/common.json';
 import licenceData from '../data/licences.json';
 import { useSelectedLicence } from '../context/SelectedLicenceContext.jsx';
+import { licenceHref } from '../navigation.js';
 import Arrow from './Arrow.jsx';
 import Badge from './Badge.jsx';
 import NumberCircle from './NumberCircle.jsx';
@@ -31,7 +32,7 @@ export default function LicenceHistory({ licence }) {
           <bdi>{licence.originalName}</bdi>
         </h3>
         <Badge text={status.label} tone={status.badgeTone} />
-        <a className="licence-history-link" href={`#licence-${licence.id}`} onClick={openDetails}>
+        <a className="licence-history-link" href={licenceHref(licence.id)} onClick={openDetails}>
           <Translated text={content.fullDetails} />
           &nbsp;
           <Arrow />

@@ -2,6 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useState } from 'rea
 import licenceData from '../data/licences.json';
 import site from '../data/site.json';
 import { SINGLE_COLUMN_MAX_WIDTH } from '../config.js';
+import { licenceHref } from '../navigation.js';
 
 const { licences: LICENCES } = licenceData;
 const DEFAULT_LICENCE_ID = site.defaultLicenceId;
@@ -44,8 +45,15 @@ export function SelectedLicenceProvider({ children }) {
     document.getElementById(window.location.hash.slice(1))?.scrollIntoView();
   }, [followHash]);
 
-  /** Opens a licence from elsewhere on the page: updates the address and scrolls to the map. */
+  /**
+   * Opens a licence from elsewhere: updates the address and scrolls to the map.
+   * The map is on the main page, so from any other page this goes there.
+   */
   function openLicence(licenceId) {
+    if (!document.getElementById('map')) {
+      window.location.href = licenceHref(licenceId);
+      return;
+    }
     const hash = `#licence-${licenceId}`;
     if (window.location.hash === hash) {
       followHash();

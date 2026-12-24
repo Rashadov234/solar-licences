@@ -12,7 +12,8 @@
     "label": {
       "ar": "تبدّل الأسماء",
       "en": "Name changes"
-    }
+    },
+    "page": "/names"
   },
   {
     "id": "decisions",
