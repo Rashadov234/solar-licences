@@ -18,9 +18,11 @@ export default function SourceList({ ids, isStacked = false }) {
   );
 }
 
-/** A source opens in the document viewer, on its own website, or not at all. */
+const isPdf = (url) => new URL(url).pathname.toLowerCase().endsWith('.pdf');
+
+/** A source opens in the document viewer (a PDF does too), on its own website, or not at all. */
 function SourceItem({ source }) {
-  const { openDocument } = useDocumentViewer();
+  const { openDocument, openPdf } = useDocumentViewer();
   const isMedia = source.kind === 'media';
   const content = (
     <>
@@ -43,6 +45,17 @@ function SourceItem({ source }) {
         type="button"
         className="source-item source-item--clickable"
         onClick={() => openDocument(source.documentId)}
+      >
+        {content}
+      </button>
+    );
+  }
+  if (source.url && isPdf(source.url)) {
+    return (
+      <button
+        type="button"
+        className="source-item source-item--clickable"
+        onClick={() => openPdf(source.url, source.name)}
       >
         {content}
       </button>

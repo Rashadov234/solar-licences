@@ -3,15 +3,22 @@ import DocumentDialog from '../components/DocumentDialog.jsx';
 
 const DocumentViewerContext = createContext(null);
 
-/** Lets any component open a Cabinet document in the dialog, with openDocument(documentId). */
+/**
+ * Lets any component open a document in the pop-up viewer:
+ * openDocument(documentId) for a Cabinet document, openPdf(url, title) for any other PDF.
+ */
 export function DocumentViewerProvider({ children }) {
-  const [openDocumentId, setOpenDocumentId] = useState(null);
+  const [openedDocument, setOpenedDocument] = useState(null);
+  const value = {
+    openDocument: (documentId) => setOpenedDocument({ documentId }),
+    openPdf: (pdfUrl, pdfTitle) => setOpenedDocument({ pdfUrl, pdfTitle }),
+  };
 
   return (
-    <DocumentViewerContext.Provider value={{ openDocument: setOpenDocumentId }}>
+    <DocumentViewerContext.Provider value={value}>
       {children}
-      {openDocumentId && (
-        <DocumentDialog documentId={openDocumentId} onClose={() => setOpenDocumentId(null)} />
+      {openedDocument && (
+        <DocumentDialog {...openedDocument} onClose={() => setOpenedDocument(null)} />
       )}
     </DocumentViewerContext.Provider>
   );

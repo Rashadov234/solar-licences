@@ -1,7 +1,52 @@
 {
-  "decision": { "ar": "القرار", "en": "Decision" },
-  "close": { "ar": "إغلاق", "en": "Close" },
-  "originalPdf": { "ar": "ملف PDF الأصلي", "en": "Original PDF" },
+  "label": {
+    "ar": "عارض الوثائق",
+    "en": "Document viewer"
+  },
+  "decision": {
+    "ar": "القرار",
+    "en": "Decision"
+  },
+  "close": {
+    "ar": "إغلاق",
+    "en": "Close"
+  },
+  "previousPage": {
+    "ar": "الصفحة السابقة",
+    "en": "Previous page"
+  },
+  "nextPage": {
+    "ar": "الصفحة التالية",
+    "en": "Next page"
+  },
+  "pageCounter": {
+    "ar": "الصفحة {page} من {pageCount}",
+    "en": "Page {page} of {pageCount}"
+  },
+  "zoomOut": {
+    "ar": "تصغير",
+    "en": "Zoom out"
+  },
+  "zoomIn": {
+    "ar": "تكبير",
+    "en": "Zoom in"
+  },
+  "thumbnail": {
+    "ar": "الصفحة {page}",
+    "en": "Page {page}"
+  },
+  "originalPdf": {
+    "ar": "ملف PDF الأصلي",
+    "en": "Original PDF"
+  },
+  "scannedPages": {
+    "ar": "الصفحات الممسوحة",
+    "en": "Scanned pages"
+  },
+  "openInNewTab": {
+    "ar": "افتح في نافذة جديدة",
+    "en": "Open in a new tab"
+  },
   "statement": {
     "title": {
       "ar": "من بيان جلسة 12 أيار 2022",
