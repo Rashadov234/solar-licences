@@ -27,7 +27,8 @@
     "label": {
       "ar": "الخريطة والقدرة",
       "en": "Map and capacity"
-    }
+    },
+    "page": "/map"
   },
   {
     "id": "transfer",

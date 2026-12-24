@@ -47,7 +47,7 @@ export function SelectedLicenceProvider({ children }) {
 
   /**
    * Opens a licence from elsewhere: updates the address and scrolls to the map.
-   * The map is on the main page, so from any other page this goes there.
+   * From a page without the map, this goes to the page that has it.
    */
   function openLicence(licenceId) {
     if (!document.getElementById('map')) {

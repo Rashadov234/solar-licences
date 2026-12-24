@@ -20,9 +20,10 @@ export function sectionHref(sectionId) {
   return currentPath() === '/' ? `#${sectionId}` : `/#${sectionId}`;
 }
 
-/** Link to a licence's details, beside the map on the main page. */
+/** Link to a licence's details, beside the map, wherever the map section lives. */
 export function licenceHref(licenceId) {
-  return `${currentPath() === '/' ? '' : '/'}#licence-${licenceId}`;
+  const mapPath = sections.find(({ id }) => id === 'map').page ?? '/';
+  return `${currentPath() === mapPath ? '' : mapPath}#licence-${licenceId}`;
 }
 
 /** Link to a year on the timeline page. */

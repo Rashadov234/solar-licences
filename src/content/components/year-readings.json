@@ -6,7 +6,7 @@
         "ar": "رخص مُنحت",
         "en": "Licences granted"
       },
-      "href": "#map"
+      "href": "/map"
     },
     {
       "countName": "firstContracts",
@@ -30,7 +30,7 @@
         "ar": "عقود جديدة وُقّعت",
         "en": "New contracts signed"
       },
-      "href": "#map"
+      "href": "/map"
     },
     {
       "countName": "underConstruction",
@@ -38,7 +38,7 @@
         "ar": "محطات قيد البناء",
         "en": "Plants under construction"
       },
-      "href": "#licence-4"
+      "href": "/map#licence-4"
     },
     {
       "countName": "producingPower",

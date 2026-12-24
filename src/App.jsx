@@ -22,6 +22,7 @@ import Sources from './sections/Sources.jsx';
 const SECTION_PAGES = {
   timeline: Timeline,
   names: NameChanges,
+  map: MapAndCapacity,
 };
 
 /** The main page, or a section's own page, chosen from the address. */
@@ -50,7 +51,6 @@ export default function App() {
               <KeyFigures />
               <SectionNav />
               <Decisions />
-              <MapAndCapacity />
               <Transfer />
               <Money />
               <MissingDocuments />
