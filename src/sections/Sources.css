@@ -1,0 +1,31 @@
+.sources-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* A chevron that points down when closed and up when open. */
+.sources-toggle-icon {
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.2s;
+}
+
+.sources-toggle[aria-expanded='true'] .sources-toggle-icon {
+  transform: translateY(2px) rotate(-135deg);
+}
+
+.sources-lists {
+  margin-top: 20px;
+  animation: sources-open 0.25s ease-out;
+}
+
+@keyframes sources-open {
+  0% {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+}
