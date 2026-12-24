@@ -1,9 +1,10 @@
-/* Pop-up viewer for the Cabinet documents. */
+/* Pop-up viewer for the documents. Every document gets the same frame, whatever it holds. */
 
 .document-dialog {
-  width: min(900px, calc(100vw - 32px));
+  width: min(1100px, calc(100vw - 32px));
   max-width: none;
-  max-height: calc(100dvh - 32px);
+  height: calc(100dvh - 32px);
+  max-height: none;
   margin: auto;
   padding: 0;
   overflow: hidden;
@@ -121,8 +122,8 @@
 .viewer-pdf {
   display: block;
   flex: 1;
+  min-height: 0;
   width: 100%;
-  height: calc(100dvh - 160px);
   border: 0;
   background: #eef2f6;
 }
@@ -201,7 +202,6 @@
 @media (max-width: 640px) {
   .document-dialog {
     width: 100vw;
-    max-height: 100dvh;
     height: 100dvh;
     border-radius: 0;
   }
