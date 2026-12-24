@@ -3,7 +3,6 @@ import { LanguageProvider } from './context/LanguageContext.jsx';
 import { SelectedLicenceProvider } from './context/SelectedLicenceContext.jsx';
 import { DocumentViewerProvider } from './context/DocumentViewerContext.jsx';
 import TopStrip from './components/TopStrip.jsx';
-import Footer from './components/Footer.jsx';
 import SectionPage, { subPageTitle } from './pages/SectionPage.jsx';
 import Hero from './sections/Hero.jsx';
 import JumpLinks from './components/JumpLinks.jsx';
@@ -55,7 +54,6 @@ export default function App() {
               <Sources />
             </main>
           )}
-          <Footer />
         </DocumentViewerProvider>
       </SelectedLicenceProvider>
     </LanguageProvider>
