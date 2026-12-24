@@ -11,6 +11,14 @@
     {
       "source": "/map",
       "destination": "/index.html"
+    },
+    {
+      "source": "/decisions",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/missing",
+      "destination": "/index.html"
     }
   ]
 }

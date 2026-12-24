@@ -1,5 +1,6 @@
 import content from '../content/sections/missing-documents.json';
 import openQuestions from '../data/open-questions.json';
+import { sectionHref } from '../navigation.js';
 import Card, { CardColumns } from '../components/Card.jsx';
 import PageSection from '../components/PageSection.jsx';
 import SectionHeader, { SectionSubtitle } from '../components/SectionHeader.jsx';
@@ -10,7 +11,7 @@ import './MissingDocuments.css';
 
 export default function MissingDocuments() {
   const decisionsLink = (
-    <a className="button" href="#decisions">
+    <a className="button" href={sectionHref('decisions')}>
       <Translated text={content.missingDecisionsLink} />
     </a>
   );

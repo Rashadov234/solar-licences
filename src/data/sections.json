@@ -20,7 +20,8 @@
     "label": {
       "ar": "القرارات",
       "en": "Decisions"
-    }
+    },
+    "page": "/decisions"
   },
   {
     "id": "map",
@@ -49,7 +50,8 @@
     "label": {
       "ar": "الوثائق الناقصة",
       "en": "Missing documents"
-    }
+    },
+    "page": "/missing"
   },
   {
     "id": "sources",

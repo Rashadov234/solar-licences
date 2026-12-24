@@ -23,6 +23,8 @@ const SECTION_PAGES = {
   timeline: Timeline,
   names: NameChanges,
   map: MapAndCapacity,
+  decisions: Decisions,
+  missing: MissingDocuments,
 };
 
 /** The main page, or a section's own page, chosen from the address. */
@@ -50,10 +52,8 @@ export default function App() {
               <Funnel />
               <KeyFigures />
               <SectionNav />
-              <Decisions />
               <Transfer />
               <Money />
-              <MissingDocuments />
               <Sources />
             </main>
           )}
