@@ -4,7 +4,8 @@
     "label": {
       "ar": "التسلسل الزمني",
       "en": "Timeline"
-    }
+    },
+    "page": "/timeline"
   },
   {
     "id": "names",

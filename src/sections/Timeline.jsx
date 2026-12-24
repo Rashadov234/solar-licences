@@ -63,7 +63,7 @@ function TimelineYear({ year, events }) {
   const { isArabic } = useLanguage();
 
   return (
-    <div className="timeline-year">
+    <div className="timeline-year" id={`year-${year}`}>
       <b className="timeline-year-number">
         {year}
         <small className="timeline-year-count">{formatEventCount(events.length, isArabic)}</small>

@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { useLanguage } from '../context/LanguageContext.jsx';
 import { useActiveSection } from '../hooks/useActiveSection.js';
+import { currentPageSection, sectionHref } from '../navigation.js';
 import content from '../content/components/section-nav.json';
 import SECTIONS from '../data/sections.json';
 import SourceLegend from './SourceLegend.jsx';
@@ -10,7 +11,9 @@ import './SectionNav.css';
 /** Sticky menu that highlights the section being read. */
 export default function SectionNav() {
   const { translate } = useLanguage();
-  const activeSectionId = useActiveSection(SECTIONS);
+  const observedSectionId = useActiveSection(SECTIONS);
+  // On a section's own page, that section stays highlighted.
+  const activeSectionId = currentPageSection()?.id ?? observedSectionId;
   const linksRef = useRef(null);
 
   // On small screens the menu scrolls sideways, so keep the active link centred.
@@ -33,7 +36,7 @@ export default function SectionNav() {
             <a
               key={section.id}
               className="section-nav-link"
-              href={`#${section.id}`}
+              href={sectionHref(section.id)}
               aria-current={section.id === activeSectionId ? 'true' : undefined}
             >
               <Translated text={section.label} />

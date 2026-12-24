@@ -2,6 +2,7 @@ import content from '../content/sections/year-snapshot.json';
 import eventData from '../data/events.json';
 import site from '../data/site.json';
 import { useYearPlayer } from '../hooks/useYearPlayer.js';
+import { timelineYearHref } from '../navigation.js';
 import Landscape from '../components/Landscape.jsx';
 import SectionHeader from '../components/SectionHeader.jsx';
 import Translated from '../components/Translated.jsx';
@@ -58,7 +59,7 @@ function YearEvents({ year }) {
         </p>
       )}
       {events.map((event) => (
-        <a key={event.title.en} className="year-event" href="#timeline">
+        <a key={event.title.en} className="year-event" href={timelineYearHref(year)}>
           <i className="year-event-dot" style={{ background: EVENT_TYPES[event.type].color }} />
           <span>
             <Translated text={event.title} />

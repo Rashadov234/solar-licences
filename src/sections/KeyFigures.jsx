@@ -2,6 +2,7 @@ import content from '../content/sections/key-figures.json';
 import site from '../data/site.json';
 import { DEADLINE } from '../config.js';
 import { getSectionLabel } from '../text.js';
+import { sectionHref } from '../navigation.js';
 import { LICENCE_COUNT } from '../licence-status.js';
 import Arrow from '../components/Arrow.jsx';
 import SectionHeader from '../components/SectionHeader.jsx';
@@ -71,7 +72,7 @@ function DeadlineTile() {
 
 function SectionLink({ sectionId }) {
   return (
-    <a className="key-figure-link" href={`#${sectionId}`}>
+    <a className="key-figure-link" href={sectionHref(sectionId)}>
       <Translated text={getSectionLabel(sectionId)} /> <Arrow />
     </a>
   );

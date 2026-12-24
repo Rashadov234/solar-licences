@@ -22,14 +22,15 @@ function saveLanguage(language) {
   }
 }
 
-export function LanguageProvider({ children }) {
+/** pageTitle: title of the browser tab, if not the site's own. */
+export function LanguageProvider({ pageTitle = common.pageTitle, children }) {
   const [language, setLanguage] = useState(readSavedLanguage);
 
   useLayoutEffect(() => {
     document.documentElement.lang = language;
     document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr';
-    document.title = common.pageTitle[language];
-  }, [language]);
+    document.title = pageTitle[language];
+  }, [language, pageTitle]);
 
   function toggleLanguage() {
     const nextLanguage = language === 'ar' ? 'en' : 'ar';

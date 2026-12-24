@@ -2,32 +2,50 @@
   "readings": [
     {
       "countName": "licencesGranted",
-      "label": { "ar": "رخص مُنحت", "en": "Licences granted" },
+      "label": {
+        "ar": "رخص مُنحت",
+        "en": "Licences granted"
+      },
       "href": "#map"
     },
     {
       "countName": "firstContracts",
-      "label": { "ar": "عقود أولى وُقّعت", "en": "First contracts signed" },
-      "href": "#timeline"
+      "label": {
+        "ar": "عقود أولى وُقّعت",
+        "en": "First contracts signed"
+      },
+      "href": "/timeline"
     },
     {
       "countName": "ownerChanges",
-      "label": { "ar": "مشاريع تبدّل أصحابها أو حصصهم", "en": "Projects with changed owners or shares" },
+      "label": {
+        "ar": "مشاريع تبدّل أصحابها أو حصصهم",
+        "en": "Projects with changed owners or shares"
+      },
       "href": "#names"
     },
     {
       "countName": "newContracts",
-      "label": { "ar": "عقود جديدة وُقّعت", "en": "New contracts signed" },
+      "label": {
+        "ar": "عقود جديدة وُقّعت",
+        "en": "New contracts signed"
+      },
       "href": "#map"
     },
     {
       "countName": "underConstruction",
-      "label": { "ar": "محطات قيد البناء", "en": "Plants under construction" },
+      "label": {
+        "ar": "محطات قيد البناء",
+        "en": "Plants under construction"
+      },
       "href": "#licence-4"
     },
     {
       "countName": "producingPower",
-      "label": { "ar": "محطات تنتج الكهرباء", "en": "Plants producing power" },
+      "label": {
+        "ar": "محطات تنتج الكهرباء",
+        "en": "Plants producing power"
+      },
       "href": "#money"
     }
   ]
