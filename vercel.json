@@ -1,28 +1,3 @@
 {
-  "rewrites": [
-    {
-      "source": "/:language(ar|en)",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/:language(ar|en)/:path*",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/timeline",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/names",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/map",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/documents",
-      "destination": "/index.html"
-    }
-  ]
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }

@@ -24,7 +24,7 @@ Wherever a file lists `sources`, each item is a key of `data/sources.json`.
 | `funnel.json` | The funnel stages, from the 2017 replies to the plants producing power. |
 | `open-questions.json` | `missingDocuments`: official documents we did not find. `sourceDisagreements`: points on which the sources disagree. |
 | `sections.json` | Main sections, in page order. The `id` is also the link anchor, for example `#money`. |
-| `pages.json` | The sub pages: their `path`, the `sections` they hold, in order, and an optional `label` (otherwise the label of their only section). Links to a section go to the page that holds it. A new page also needs a rewrite in `vercel.json`, and its sections need a component in `SECTION_COMPONENTS` in `src/App.jsx`. |
+| `pages.json` | The sub pages: their `path`, the `sections` they hold, in order, and an optional `label` (otherwise the label of their only section). Links to a section go to the page that holds it. Its sections need a component in `SECTION_COMPONENTS` in `src/App.jsx`. |
 | `lebanon-map.json` | Governorate outlines (Natural Earth, public domain, simplified) and the marker position of each licence. Only licence 4 (Bino) sits near its real location. |
 
 ### Licence fields
