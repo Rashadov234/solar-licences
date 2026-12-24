@@ -3,9 +3,9 @@
     "ar": "11 رخصة شمسية في لبنان، ولا كهرباء منها حتى اليوم",
     "en": "Lebanon granted 11 solar licences. None has produced power yet"
   },
-  "goToSection": {
-    "ar": "انتقل إلى القسم",
-    "en": "Go to section"
+  "openPage": {
+    "ar": "افتح الصفحة",
+    "en": "Open page"
   },
   "shortcuts": [
     {

@@ -1,23 +1,30 @@
+/* Sizes copied from experts-register.vercel.app, so the two bars match. */
+
 .top-strip {
+  height: 28px;
   background: var(--navy);
 }
 
 .top-strip-inner {
   display: flex;
   justify-content: flex-end;
+  align-items: center;
+  height: 100%;
 }
 
 .language-switch {
-  min-height: 44px;
-  padding: 0 14px;
+  padding: 4px 10px;
   border: 0;
   border-radius: 999px;
   background: none;
   color: #fff;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 700;
+  line-height: 1;
+  transition: background 0.2s;
 }
 
-.language-switch:hover {
+.language-switch:hover,
+.language-switch:focus-visible {
   background: #ffffff29;
 }

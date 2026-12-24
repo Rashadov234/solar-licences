@@ -1,0 +1,28 @@
+{
+  "label": {
+    "ar": "أقسام هذه الصفحة",
+    "en": "Sections on this page"
+  },
+  "links": [
+    {
+      "section": "funnel",
+      "icon": "funnel"
+    },
+    {
+      "section": "figures",
+      "icon": "figures"
+    },
+    {
+      "section": "transfer",
+      "icon": "transfer"
+    },
+    {
+      "section": "money",
+      "icon": "money"
+    },
+    {
+      "section": "sources",
+      "icon": "sources"
+    }
+  ]
+}

@@ -1,5 +1,19 @@
 [
   {
+    "id": "funnel",
+    "label": {
+      "ar": "من 265 طلباً إلى صفر",
+      "en": "From 265 replies to none"
+    }
+  },
+  {
+    "id": "figures",
+    "label": {
+      "ar": "أين أصبحت الرخص",
+      "en": "Where the licences stand"
+    }
+  },
+  {
     "id": "timeline",
     "label": {
       "ar": "التسلسل الزمني",

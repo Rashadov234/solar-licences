@@ -20,7 +20,7 @@ function daysUntilDeadline() {
 
 export default function KeyFigures() {
   return (
-    <section className="container intro-section">
+    <section id="figures" className="container intro-section">
       <SectionHeader title={content.title} />
       <TileGrid>
         {content.figures.map((figure) => (

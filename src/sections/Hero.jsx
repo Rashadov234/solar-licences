@@ -6,15 +6,15 @@ import './Hero.css';
 
 export default function Hero() {
   return (
-    <div className="hero">
+    <header className="hero">
       <div className="container hero-inner">
-        <div>
+        <div className="hero-text">
           <h1 className="hero-title">
             <Translated text={content.title} />
           </h1>
         </div>
         {/* Cards that open the sub pages. page: a path in data/pages.json. */}
-        <div className="hero-shortcuts">
+        <nav className="hero-shortcuts">
           {content.shortcuts.map((shortcut) => (
             <a
               key={shortcut.page}
@@ -22,21 +22,19 @@ export default function Hero() {
               href={shortcut.page}
               style={{ '--card-color': shortcut.color }}
             >
-              <span>
-                <b className="shortcut-title">
-                  <Translated text={pageLabel(pages.find(({ path }) => path === shortcut.page))} />
-                </b>
-                <small className="shortcut-caption">
-                  <Translated text={shortcut.caption} />
-                </small>
+              <b className="shortcut-title">
+                <Translated text={pageLabel(pages.find(({ path }) => path === shortcut.page))} />
+              </b>
+              <span className="shortcut-caption">
+                <Translated text={shortcut.caption} />
               </span>
-              <span className="button shortcut-button">
-                <Translated text={content.goToSection} />
+              <span className="shortcut-open">
+                <Translated text={content.openPage} />
               </span>
             </a>
           ))}
-        </div>
+        </nav>
       </div>
-    </div>
+    </header>
   );
 }

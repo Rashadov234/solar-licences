@@ -6,6 +6,7 @@ import TopStrip from './components/TopStrip.jsx';
 import Footer from './components/Footer.jsx';
 import SectionPage, { subPageTitle } from './pages/SectionPage.jsx';
 import Hero from './sections/Hero.jsx';
+import JumpLinks from './components/JumpLinks.jsx';
 import Funnel from './sections/Funnel.jsx';
 import KeyFigures from './sections/KeyFigures.jsx';
 import Timeline from './sections/Timeline.jsx';
@@ -50,6 +51,7 @@ export default function App() {
           ) : (
             <main>
               <Hero />
+              <JumpLinks />
               <Funnel showLegend />
               <KeyFigures />
               <Transfer />

@@ -14,7 +14,7 @@ const DOT_SPACING = 10;
 /** From 265 replies in 2017 to zero plants today. One dot is drawn per company, licence or plant. */
 export default function Funnel({ showLegend = false }) {
   return (
-    <section className="container intro-section">
+    <section id="funnel" className="container intro-section">
       <SectionHeader title={content.title} intro={content.intro} />
       {showLegend && <FrameLegend />}
       <div className="funnel">
