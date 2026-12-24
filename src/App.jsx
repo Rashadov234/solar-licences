@@ -21,9 +21,8 @@ import Sources from './sections/Sources.jsx';
 const SECTION_COMPONENTS = {
   timeline: Timeline,
   names: NameChanges,
-  decisions: Decisions,
-  map: MapAndCapacity,
-  missing: MissingDocuments,
+  transfer: Transfer,
+  money: Money,
 };
 
 /** The main page, or a section's own page, chosen from the address. */
@@ -49,8 +48,9 @@ export default function App() {
               <JumpLinks />
               <Funnel showLegend />
               <KeyFigures />
-              <Transfer />
-              <Money />
+              <MapAndCapacity />
+              <Decisions />
+              <MissingDocuments />
               <Sources />
             </main>
           )}

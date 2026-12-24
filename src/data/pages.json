@@ -12,20 +12,15 @@
     ]
   },
   {
-    "path": "/map",
+    "path": "/transfer",
     "sections": [
-      "map"
+      "transfer"
     ]
   },
   {
-    "path": "/documents",
-    "label": {
-      "ar": "القرارات والوثائق الناقصة",
-      "en": "Decisions and missing documents"
-    },
+    "path": "/money",
     "sections": [
-      "decisions",
-      "missing"
+      "money"
     ]
   }
 ]

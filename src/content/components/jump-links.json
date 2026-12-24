@@ -13,12 +13,16 @@
       "icon": "figures"
     },
     {
-      "section": "transfer",
-      "icon": "transfer"
+      "section": "map",
+      "icon": "map"
     },
     {
-      "section": "money",
-      "icon": "money"
+      "section": "decisions",
+      "icon": "decisions"
+    },
+    {
+      "section": "missing",
+      "icon": "missing"
     },
     {
       "section": "sources",

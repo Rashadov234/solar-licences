@@ -3,16 +3,19 @@ import BarComparison from '../components/BarComparison.jsx';
 import Card, { CardColumns } from '../components/Card.jsx';
 import PageSection from '../components/PageSection.jsx';
 import SectionHeader, { SectionSubtitle } from '../components/SectionHeader.jsx';
+import { FrameLegend } from '../components/SourceLegend.jsx';
 import SourceList from '../components/SourceList.jsx';
 import Translated from '../components/Translated.jsx';
 import './Money.css';
 
-export default function Money() {
+/** showLegend: put the source legend above the cards. */
+export default function Money({ showLegend = false }) {
   const { transferPrices, powerPrices, paidToState, possibleOutput } = content;
 
   return (
     <PageSection id="money" isTinted>
       <SectionHeader title={content.title} />
+      {showLegend && <FrameLegend />}
       <CardColumns>
         <MoneyCard content={transferPrices}>
           <BarComparison bars={transferPrices.bars} />

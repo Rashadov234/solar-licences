@@ -25,19 +25,19 @@
       }
     },
     {
-      "page": "/map",
+      "page": "/transfer",
       "color": "var(--orange)",
       "caption": {
-        "ar": "165 ميغاواط · 11 رخصة في أربع مناطق",
-        "en": "165 MW · 11 licences in four regions"
+        "ar": "4 خطوات · من كتاب إلى الوزارة حتى عقد جديد",
+        "en": "4 steps · from a letter to the ministry to a new contract"
       }
     },
     {
-      "page": "/documents",
+      "page": "/money",
       "color": "var(--red)",
       "caption": {
-        "ar": "10 قرارات، 4 منها لم نجد نصها · والوثائق الناقصة",
-        "en": "10 decisions, 4 not found · and the missing documents"
+        "ar": "سعرا نقل معلنان · وسعر الكهرباء الذي تدفعه الدولة",
+        "en": "2 public transfer prices · and what the state pays for power"
       }
     }
   ]

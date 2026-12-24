@@ -1,6 +1,7 @@
 import content from '../content/components/jump-links.json';
 import { useLanguage } from '../context/LanguageContext.jsx';
 import { getSectionLabel } from '../text.js';
+import { sectionHref } from '../navigation.js';
 import Translated from './Translated.jsx';
 import './JumpLinks.css';
 
@@ -29,15 +30,22 @@ const ICONS = {
       <path d="M3 21h19" strokeWidth="1.6" opacity=".45" />
     </svg>
   ),
-  transfer: (
+  map: (
     <svg {...ICON}>
-      <path d="M4 8h15l-4-4M20 16H5l4 4" />
+      <path d="M12 21s-6-5.5-6-11a6 6 0 0 1 12 0c0 5.5-6 11-6 11z" />
+      <circle cx="12" cy="10" r="2" />
     </svg>
   ),
-  money: (
+  decisions: (
     <svg {...ICON}>
-      <rect x="3" y="6" width="18" height="12" rx="2" />
-      <circle cx="12" cy="12" r="2.5" />
+      <path d="M7 3h7l4 4v14H7z" />
+      <path d="M14 3v4h4M10 14l2 2 4-4" />
+    </svg>
+  ),
+  missing: (
+    <svg {...ICON}>
+      <circle cx="11" cy="11" r="6" />
+      <path d="M20 20l-4.5-4.5" />
     </svg>
   ),
   sources: (
@@ -59,7 +67,7 @@ export default function JumpLinks() {
       style={{ '--link-count': content.links.length }}
     >
       {content.links.map(({ section, icon }) => (
-        <a key={section} className="jump-link" href={`#${section}`}>
+        <a key={section} className="jump-link" href={sectionHref(section)}>
           <span className="jump-link-title">
             <Translated text={getSectionLabel(section)} />
           </span>
