@@ -7,7 +7,7 @@ import TopStrip from './components/TopStrip.jsx';
 import SectionNav from './components/SectionNav.jsx';
 import Footer from './components/Footer.jsx';
 import TimelinePage from './pages/TimelinePage.jsx';
-import YearSnapshot from './sections/YearSnapshot.jsx';
+import Hero from './sections/Hero.jsx';
 import Funnel from './sections/Funnel.jsx';
 import KeyFigures from './sections/KeyFigures.jsx';
 import NameChanges from './sections/NameChanges.jsx';
@@ -36,7 +36,7 @@ export default function App() {
             </>
           ) : (
             <main>
-              <YearSnapshot />
+              <Hero />
               <Funnel />
               <KeyFigures />
               <SectionNav />
