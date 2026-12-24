@@ -1,0 +1,39 @@
+{
+  "title": {
+    "ar": "من ربح الرخصة، ومن يحملها اليوم",
+    "en": "Who won each licence, and who holds it today"
+  },
+  "intro": {
+    "ar": "ثماني رخص تبدّل أصحابها أو حصصهم. خمسة تغييرات يثبتها قرار رسمي نملكه، وثلاثة نعرفها من الصحافة. الأزرق الفاتح يدل على مساهم لم يكن في التحالف الأصلي.",
+    "en": "Eight licences changed owners or shares. Five changes are proven by an official decision we hold. We know the other three from the press. Light blue marks a shareholder who was not in the original consortium."
+  },
+  "filters": [
+    { "id": "all", "label": { "ar": "الكل", "en": "All 11" } },
+    {
+      "id": "changed",
+      "label": { "ar": "تبدّلت", "en": "Changed" },
+      "match": { "field": "status", "notEquals": "no-information" }
+    },
+    {
+      "id": "cma-cgm",
+      "label": { "ar": "انتقلت إلى CMA CGM", "en": "Went to CMA CGM" },
+      "match": { "field": "currentHolder", "equals": "Merit Invest (CMA CGM)" }
+    },
+    {
+      "id": "no-information",
+      "label": { "ar": "بلا معلومات", "en": "No information" },
+      "match": { "field": "status", "equals": "no-information" }
+    }
+  ],
+  "cdn": {
+    "title": {
+      "ar": "C.D.N: شركة بلا رخصة معروفة",
+      "en": "C.D.N: a company with no known licence"
+    },
+    "text": {
+      "ar": "وقّعت الوزارة عقداً معها في 8 تشرين الأول 2026. لا يرد اسمها بين تحالفات 2022 ولا في القرارات الستة التي نملكها. قد تكون شركة المشروع لرخصة ELECT-STC أو لرخصة Ecosys-Kaco. ولا يمكن استبعاد الرخص الثلاث التي لا معلومات عنها. هذا ترجيح منا، ولا وثيقة تثبته.",
+      "en": "The ministry signed a contract with it on 8 October 2026. Its name is not among the 2022 consortia or in the six decisions we hold. It may be the project company for the ELECT-STC licence or the Ecosys-Kaco one. The three licences with no information cannot be ruled out either. This is our reading, and no document proves it."
+    },
+    "sources": ["almodonOct2026", "energyNews"]
+  }
+}

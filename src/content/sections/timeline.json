@@ -1,0 +1,12 @@
+{
+  "title": { "ar": "تسع سنوات، خطوة بخطوة", "en": "Nine years, step by step" },
+  "intro": {
+    "ar": "توقف المشروع مرتين: بعد 2017، ثم بعد عقود 2023. عاد إلى الحركة حين بدأت الرخص تنتقل إلى مالكين جدد.",
+    "en": "The project stalled twice: after 2017, and again after the 2023 contracts. It moved once licences began passing to new owners."
+  },
+  "allEvents": { "ar": "كل الأحداث", "en": "All events" },
+  "eventCount": {
+    "en": { "one": "1 event", "other": "{count} events" },
+    "ar": { "one": "حدث واحد", "two": "حدثان", "few": "{count} أحداث", "many": "{count} حدثاً" }
+  }
+}

@@ -1,0 +1,43 @@
+.licence-panel {
+  scroll-margin-top: 72px; /* height of the sticky menu, plus a gap */
+}
+
+.licence-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.pill.licence-picker-button {
+  width: 44px;
+  padding: 0;
+}
+
+.licence-name {
+  margin-bottom: 8px;
+  font-size: 27px;
+}
+
+.licence-facts {
+  display: grid;
+  grid-template-columns: minmax(110px, 170px) minmax(0, 1fr);
+  margin: 14px 0 0;
+  font-size: 15.5px;
+}
+
+.licence-fact-label,
+.licence-fact-value {
+  margin: 0;
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+
+.licence-fact-label {
+  padding-inline-end: 12px;
+  color: var(--muted);
+}
+
+.licence-fact-value {
+  font-weight: 700;
+}

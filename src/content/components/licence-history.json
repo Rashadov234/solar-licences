@@ -1,0 +1,8 @@
+{
+  "fullDetails": { "ar": "كل مواصفات الرخصة", "en": "Full licence details" },
+  "sharesNotPublished": { "ar": "الحصص غير منشورة", "en": "Shares not published" },
+  "noInformation": {
+    "ar": "لم نجد معلومات عن أي تغيير. لا يعني ذلك أن التغيير لم يحصل.",
+    "en": "We found no information on any change. That does not mean there was none."
+  }
+}

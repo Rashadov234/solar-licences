@@ -1,0 +1,495 @@
+{
+  "eventTypes": {
+    "decision": {
+      "label": {
+        "ar": "قرارات مجلس الوزراء",
+        "en": "Cabinet decisions"
+      },
+      "color": "var(--accent)"
+    },
+    "ownership": {
+      "label": {
+        "ar": "تبدّل الشركات",
+        "en": "Company changes"
+      },
+      "color": "var(--orange)"
+    },
+    "contract": {
+      "label": {
+        "ar": "العقود",
+        "en": "Contracts"
+      },
+      "color": "var(--green)"
+    },
+    "deadline": {
+      "label": {
+        "ar": "المهل والأشغال",
+        "en": "Deadlines and works"
+      },
+      "color": "var(--red)"
+    },
+    "tender": {
+      "label": {
+        "ar": "المنافسة",
+        "en": "Tender"
+      },
+      "color": "var(--purple)"
+    }
+  },
+  "events": [
+    {
+      "year": 2017,
+      "type": "tender",
+      "date": {
+        "ar": "كانون الثاني 2017",
+        "en": "January 2017"
+      },
+      "title": {
+        "ar": "الدولة تفتح الباب",
+        "en": "The state opens the door"
+      },
+      "text": {
+        "ar": "وزارة الطاقة تدعو الشركات إلى إبداء اهتمامها ببناء 12 محطة شمسية في أربع مناطق. يصلها 265 طلباً.",
+        "en": "The Energy Ministry invites companies to express interest in building 12 solar plants in four regions. It receives 265 replies."
+      },
+      "sources": [
+        "irena"
+      ]
+    },
+    {
+      "year": 2017,
+      "type": "tender",
+      "date": {
+        "ar": "أيار – تشرين الأول 2017",
+        "en": "May – October 2017"
+      },
+      "title": {
+        "ar": "42 عرضاً",
+        "en": "42 bids"
+      },
+      "text": {
+        "ar": "تطلب الوزارة عروضاً كاملة، فيصلها 42 عرضاً. ثم يتوقف الملف نحو خمس سنوات.",
+        "en": "The ministry asks for full proposals and receives 42. The file then stalls for about five years."
+      },
+      "sources": [
+        "irena",
+        "alAraby"
+      ]
+    },
+    {
+      "year": 2019,
+      "type": "ownership",
+      "date": {
+        "ar": "تشرين الأول 2019",
+        "en": "October 2019"
+      },
+      "title": {
+        "ar": "أول تبدّل في الحصص",
+        "en": "The first change in shares"
+      },
+      "text": {
+        "ar": "في تحالف Sibline، تنتقل حصة IBC Solar ‏(11%) إلى Arina Energy. في الشهر نفسه تبدأ الأزمة المالية.",
+        "en": "In the Sibline consortium, the 11% held by IBC Solar goes to Arina Energy. The financial crisis begins the same month."
+      },
+      "sources": [
+        "alSifr"
+      ]
+    },
+    {
+      "year": 2022,
+      "type": "decision",
+      "date": {
+        "ar": "12 أيار 2022",
+        "en": "12 May 2022"
+      },
+      "title": {
+        "ar": "القرار 34: منح 11 رخصة",
+        "en": "Decision 34: 11 licences granted"
+      },
+      "text": {
+        "ar": "مجلس الوزراء يمنح 11 رخصة، قدرة كل منها 15 ميغاواط. استُبعدت شركة ثانية عشرة لأنها رفضت الضمانة المطلوبة.",
+        "en": "The Cabinet grants 11 licences of 15 megawatts each. A twelfth company was excluded because it refused the required guarantee."
+      },
+      "officialTextMissing": true,
+      "sources": [
+        "cabinetStatement2022",
+        "lcec"
+      ]
+    },
+    {
+      "year": 2023,
+      "type": "contract",
+      "date": {
+        "ar": "5 أيار 2023",
+        "en": "5 May 2023"
+      },
+      "title": {
+        "ar": "توقيع العقود الأولى",
+        "en": "The first contracts are signed"
+      },
+      "text": {
+        "ar": "الوزير وليد فياض يوقّع عقود شراء الطاقة مع التحالفات الأحد عشر. لا يتأمن التمويل.",
+        "en": "Minister Walid Fayad signs power purchase agreements with all 11 consortia. Financing does not follow."
+      },
+      "sources": [
+        "decision3_13",
+        "lorientMay2023"
+      ]
+    },
+    {
+      "year": 2024,
+      "type": "decision",
+      "date": {
+        "ar": "10 شباط 2024",
+        "en": "10 February 2024"
+      },
+      "title": {
+        "ar": "القرار 20: أول رخصة تنتقل",
+        "en": "Decision 20: the first licence moves"
+      },
+      "text": {
+        "ar": "المجلس يوافق على نقل رخصة Kfifane-Phoenix إلى Merit Invest، التابعة لمجموعة CMA CGM.",
+        "en": "The Cabinet approves the transfer of the Kfifane-Phoenix licence to Merit Invest, part of the CMA CGM group."
+      },
+      "officialTextMissing": true,
+      "sources": [
+        "decision35"
+      ]
+    },
+    {
+      "year": 2024,
+      "type": "ownership",
+      "date": {
+        "ar": "2024",
+        "en": "2024"
+      },
+      "title": {
+        "ar": "CMA CGM تجمع ثلاث رخص",
+        "en": "CMA CGM gathers three licences"
+      },
+      "text": {
+        "ar": "Merit Invest تستحوذ أيضاً على رخصتي Joun PV وDawtec-Looop-Staunch. بيعت الثانية بـ380 ألف دولار.",
+        "en": "Merit Invest also takes over the Joun PV and Dawtec-Looop-Staunch licences. The second was sold for USD 380,000."
+      },
+      "sources": [
+        "alSifr",
+        "lorientSep2025",
+        "alAraby"
+      ]
+    },
+    {
+      "year": 2024,
+      "type": "ownership",
+      "date": {
+        "ar": "كانون الأول 2024",
+        "en": "December 2024"
+      },
+      "title": {
+        "ar": "خروجان في شهر واحد",
+        "en": "Two exits in one month"
+      },
+      "text": {
+        "ar": "Arina Energy تخرج من Sibline مقابل 180 ألف دولار. وتحالف Ecosys-Kaco يطلب الخروج لصالح Innovative Group.",
+        "en": "Arina Energy leaves Sibline for USD 180,000. The Ecosys-Kaco consortium asks to exit in favour of Innovative Group."
+      },
+      "sources": [
+        "alSifr"
+      ]
+    },
+    {
+      "year": 2024,
+      "type": "decision",
+      "date": {
+        "ar": "17 كانون الأول 2024",
+        "en": "17 December 2024"
+      },
+      "title": {
+        "ar": "القرار 18: تعديل العقود",
+        "en": "Decision 18: contracts amended"
+      },
+      "text": {
+        "ar": "المجلس يوافق على تعديلات في عقود شراء الطاقة. قد يكشف نصه مسار Innovative Group.",
+        "en": "The Cabinet approves amendments to the power purchase agreements. Its text could explain how Innovative Group entered."
+      },
+      "officialTextMissing": true,
+      "sources": [
+        "decision16",
+        "decision3"
+      ]
+    },
+    {
+      "year": 2025,
+      "type": "decision",
+      "date": {
+        "ar": "7 كانون الثاني 2025",
+        "en": "7 January 2025"
+      },
+      "title": {
+        "ar": "القرار 11: تصحيح القرار 18",
+        "en": "Decision 11: correcting Decision 18"
+      },
+      "text": {
+        "ar": "المجلس يصحّح أخطاء مطبعية في القرار 18.",
+        "en": "The Cabinet corrects typing errors in Decision 18."
+      },
+      "officialTextMissing": true,
+      "sources": [
+        "decision16",
+        "decision3"
+      ]
+    },
+    {
+      "year": 2025,
+      "type": "deadline",
+      "date": {
+        "ar": "أيار 2025",
+        "en": "May 2025"
+      },
+      "title": {
+        "ar": "مهلة أخيرة حتى نهاية 2025",
+        "en": "A deadline: end of 2025"
+      },
+      "text": {
+        "ar": "الوزير جو الصدي يجمع أصحاب الرخص ويمهلهم حتى 31 كانون الأول 2025.",
+        "en": "Minister Joe Saddi meets the licence holders and gives them until 31 December 2025."
+      },
+      "sources": [
+        "energyMinistry"
+      ]
+    },
+    {
+      "year": 2025,
+      "type": "contract",
+      "date": {
+        "ar": "23 أيلول 2025",
+        "en": "23 September 2025"
+      },
+      "title": {
+        "ar": "ثلاثة عقود مع CMA CGM",
+        "en": "Three contracts with CMA CGM"
+      },
+      "text": {
+        "ar": "أول العقود الجديدة: 45 ميغاواط في جبل لبنان والشمال والبقاع.",
+        "en": "The first of the new contracts: 45 megawatts in Mount Lebanon, the North and the Bekaa."
+      },
+      "sources": [
+        "energyMinistry",
+        "almodonSep2025",
+        "decision3_13"
+      ]
+    },
+    {
+      "year": 2025,
+      "type": "decision",
+      "date": {
+        "ar": "9 تشرين الأول 2025",
+        "en": "9 October 2025"
+      },
+      "title": {
+        "ar": "القرار 17: رخصتان تتبدلان",
+        "en": "Decision 17: two licences change"
+      },
+      "text": {
+        "ar": "رخصة RIMAT 15 تنتقل إلى PrimeSouth. ورخصة Sibline تصبح لـMAN Enterprise ‏(88%) وMetrix ‏(12%).",
+        "en": "The RIMAT 15 licence goes to PrimeSouth. Sibline becomes MAN Enterprise (88%) and Metrix (12%)."
+      },
+      "sources": [
+        "decision17"
+      ]
+    },
+    {
+      "year": 2025,
+      "type": "contract",
+      "date": {
+        "ar": "25 تشرين الثاني 2025",
+        "en": "25 November 2025"
+      },
+      "title": {
+        "ar": "عقد PrimeSouth",
+        "en": "The PrimeSouth contract"
+      },
+      "text": {
+        "ar": "توقيع عقد محطة الجنوب والنبطية.",
+        "en": "The contract for the South and Nabatieh plant is signed."
+      },
+      "sources": [
+        "almodonNov2025",
+        "decision3_13"
+      ]
+    },
+    {
+      "year": 2026,
+      "type": "decision",
+      "date": {
+        "ar": "8 كانون الثاني 2026",
+        "en": "8 January 2026"
+      },
+      "title": {
+        "ar": "القرار 35: تصحيح منطقة",
+        "en": "Decision 35: a region corrected"
+      },
+      "text": {
+        "ar": "كان القرار 20 قد وضع Kfifane-Phoenix خطأً في جبل لبنان. المجلس يصحّحها إلى «الشمال وعكار».",
+        "en": "Decision 20 had wrongly placed Kfifane-Phoenix in Mount Lebanon. The Cabinet corrects it to the North and Akkar."
+      },
+      "sources": [
+        "decision35"
+      ]
+    },
+    {
+      "year": 2026,
+      "type": "decision",
+      "date": {
+        "ar": "6 شباط 2026",
+        "en": "6 February 2026"
+      },
+      "title": {
+        "ar": "القرار 16: SOLISTIS تنسحب",
+        "en": "Decision 16: SOLISTIS leaves"
+      },
+      "text": {
+        "ar": "المجلس يوافق على حصص جديدة في ELECT-STC-SOLISTIS ويطلب تأسيس شركة للمشروع.",
+        "en": "The Cabinet approves new shares in ELECT-STC-SOLISTIS and asks for a project company to be formed."
+      },
+      "sources": [
+        "decision16"
+      ]
+    },
+    {
+      "year": 2026,
+      "type": "decision",
+      "date": {
+        "ar": "4 حزيران 2026",
+        "en": "4 June 2026"
+      },
+      "title": {
+        "ar": "القرار 3: E/ONE تصبح EONE SAL",
+        "en": "Decision 3: E/ONE becomes EONE SAL"
+      },
+      "text": {
+        "ar": "خرج أربعة من المساهمين الخمسة الأصليين، ودخلت TwinCore.",
+        "en": "Four of the five original shareholders are out, and TwinCore is in."
+      },
+      "sources": [
+        "decision3"
+      ]
+    },
+    {
+      "year": 2026,
+      "type": "decision",
+      "date": {
+        "ar": "3 أيلول 2026",
+        "en": "3 September 2026"
+      },
+      "title": {
+        "ar": "القرار 3-13: شروط أخف",
+        "en": "Decision 3-13: lighter conditions"
+      },
+      "text": {
+        "ar": "المجلس يأخذ علماً بتعديل ملحقين في العقود. مثلاً، قياسات الشمس لم تعد 12 شهراً قبل استيفاء الشروط، بل 6 أشهر على الأقل قبل التشغيل.",
+        "en": "The Cabinet takes note of changes to two contract schedules. For example, solar measurements go from 12 months before the conditions are met to at least 6 months before operation."
+      },
+      "sources": [
+        "decision3_13"
+      ]
+    },
+    {
+      "year": 2026,
+      "type": "decision",
+      "date": {
+        "ar": "10 أيلول 2026",
+        "en": "10 September 2026"
+      },
+      "title": {
+        "ar": "القرار 5-18: إعفاء من رسم",
+        "en": "Decision 5-18: a levy waived"
+      },
+      "text": {
+        "ar": "إعفاء معدات المشاريع الأحد عشر من الرسم على المواد المنتجة للنفايات.",
+        "en": "Equipment for all 11 projects is exempted from the levy on waste-generating materials."
+      },
+      "sources": [
+        "decision5_18"
+      ]
+    },
+    {
+      "year": 2026,
+      "type": "deadline",
+      "date": {
+        "ar": "17 أيلول 2026",
+        "en": "17 September 2026"
+      },
+      "title": {
+        "ar": "تمديد جديد للمهلة",
+        "en": "The deadline moves again"
+      },
+      "text": {
+        "ar": "«النهار» تنشر أن المهلة مُدّدت حتى 31 كانون الأول 2026. لم نجد وثيقة التمديد الرسمية.",
+        "en": "Annahar reports that the deadline was extended to 31 December 2026. We did not find the official extension document."
+      },
+      "sources": [
+        "annahar"
+      ]
+    },
+    {
+      "year": 2026,
+      "type": "contract",
+      "date": {
+        "ar": "8 تشرين الأول 2026",
+        "en": "8 October 2026"
+      },
+      "title": {
+        "ar": "عقدان مع EONE وC.D.N",
+        "en": "Contracts with EONE and C.D.N"
+      },
+      "text": {
+        "ar": "لا يرد اسم C.D.N بين تحالفات 2022، ولم تُعلن الرخصة التي تحملها.",
+        "en": "C.D.N is not among the 2022 consortia, and the licence it holds has not been announced."
+      },
+      "sources": [
+        "almodonOct2026",
+        "energyNews"
+      ]
+    },
+    {
+      "year": 2026,
+      "type": "deadline",
+      "date": {
+        "ar": "4 كانون الأول 2026",
+        "en": "4 December 2026"
+      },
+      "title": {
+        "ar": "بدء البناء في بينو، عكار",
+        "en": "Building starts in Bino, Akkar"
+      },
+      "text": {
+        "ar": "CMA CGM تطلق أشغال المحطة الأولى. التشغيل متوقع خلال نحو 12 شهراً.",
+        "en": "CMA CGM starts work on the first plant. It is expected to operate in about 12 months."
+      },
+      "sources": [
+        "dailyBeirut",
+        "lorientDec2026"
+      ]
+    },
+    {
+      "year": 2026,
+      "type": "contract",
+      "date": {
+        "ar": "18 كانون الأول 2026",
+        "en": "18 December 2026"
+      },
+      "title": {
+        "ar": "عقد CarbonZero",
+        "en": "The CarbonZero contract"
+      },
+      "text": {
+        "ar": "إعلان العقد السابع، لمحطة في جبل لبنان. أسست الشركة MAN Enterprise وMetrix.",
+        "en": "The seventh contract is announced, for a plant in Mount Lebanon. The company was set up by MAN Enterprise and Metrix."
+      },
+      "sources": [
+        "carbonZeroStatement",
+        "businessNews"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "chooseLicence": { "ar": "اختر رخصة", "en": "Choose a licence" },
+  "labels": {
+    "region": { "ar": "المنطقة", "en": "Region" },
+    "capacity": { "ar": "القدرة", "en": "Capacity" },
+    "holderToday": { "ar": "صاحب الرخصة اليوم", "en": "Holder today" },
+    "price": { "ar": "السعر الذي تدفعه الدولة", "en": "Price the state pays" },
+    "termAndBuyer": { "ar": "المدة والمشتري", "en": "Term and buyer" },
+    "cabinetApproval": { "ar": "موافقة مجلس الوزراء", "en": "Cabinet approval" },
+    "firstContract": { "ar": "العقد الأول", "en": "First contract" },
+    "newContract": { "ar": "العقد الجديد", "en": "New contract" },
+    "transferPrice": { "ar": "سعر النقل", "en": "Transfer price" },
+    "site": { "ar": "الموقع", "en": "Site" }
+  },
+  "values": {
+    "capacity": {
+      "ar": "{megawatts} ميغاواط ({kilowatts} كيلوواط)",
+      "en": "{megawatts} megawatts ({kilowatts} kilowatts)"
+    },
+    "holderAsFarAsWeKnow": {
+      "ar": "{name}، بحسب آخر ما نعرفه",
+      "en": "{name}, as far as we know"
+    },
+    "price": {
+      "ar": "{price} سنت للكيلوواط ساعة (شروط 2022)",
+      "en": "{price} US cents per kWh (2022 terms)"
+    },
+    "termAndBuyer": { "ar": "25 عاماً، مؤسسة كهرباء لبنان", "en": "25 years, Electricité du Liban" },
+    "firstContract": { "ar": "5 أيار 2023", "en": "5 May 2023" },
+    "noKnownTransfer": { "ar": "لا نقل معروفاً", "en": "No known transfer" }
+  }
+}

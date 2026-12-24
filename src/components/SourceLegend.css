@@ -1,0 +1,13 @@
+.source-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.source-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}

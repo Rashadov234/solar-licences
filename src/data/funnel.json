@@ -1,0 +1,68 @@
+[
+  {
+    "count": 265,
+    "label": {
+      "ar": "طلباً أبدى الاهتمام",
+      "en": "expressions of interest"
+    },
+    "period": "2017",
+    "source": "irena"
+  },
+  {
+    "count": 42,
+    "label": {
+      "ar": "عرضاً قُدّم",
+      "en": "bids submitted"
+    },
+    "period": "2017",
+    "source": "irena"
+  },
+  {
+    "count": 12,
+    "label": {
+      "ar": "شركة فازت",
+      "en": "bidders selected"
+    },
+    "period": "2022",
+    "source": "cabinetStatement2022"
+  },
+  {
+    "count": 11,
+    "label": {
+      "ar": "رخصة مُنحت",
+      "en": "licences granted"
+    },
+    "period": "2022",
+    "source": "cabinetStatement2022"
+  },
+  {
+    "count": 7,
+    "label": {
+      "ar": "عقود جديدة وُقّعت",
+      "en": "new contracts signed"
+    },
+    "period": "2025–2026",
+    "source": "almodonOct2026"
+  },
+  {
+    "count": 1,
+    "label": {
+      "ar": "محطة بدأ بناؤها",
+      "en": "plant under construction"
+    },
+    "period": "2026",
+    "source": "dailyBeirut"
+  },
+  {
+    "count": 0,
+    "label": {
+      "ar": "محطات تنتج الكهرباء",
+      "en": "plants producing power"
+    },
+    "period": {
+      "ar": "اليوم",
+      "en": "today"
+    },
+    "source": "alSifr"
+  }
+]

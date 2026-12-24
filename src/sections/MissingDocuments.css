@@ -1,0 +1,4 @@
+/* Pushed down, so that it lines up across neighbouring tiles */
+.missing-document-holder {
+  margin-top: auto;
+}

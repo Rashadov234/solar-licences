@@ -1,0 +1,58 @@
+.source-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 14px;
+  margin-top: 10px;
+  font-size: 13.5px;
+}
+
+.source-list--stacked {
+  display: grid;
+  gap: 4px;
+}
+
+.source-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 30px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-weight: 600;
+  text-align: start;
+  text-decoration: none;
+}
+
+.source-item--clickable {
+  color: var(--accent-deep);
+}
+
+.source-item--clickable:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.source-list--stacked .source-item {
+  padding: 7px 0;
+  border-top: 1px solid var(--line);
+  font-size: 15.5px;
+}
+
+/* Hollow dot: media or third party. Filled dot: official source. */
+.source-dot {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+}
+
+.source-dot--official {
+  background: var(--accent);
+}
+
+.source-dot--missing {
+  border: 1.5px dashed var(--red);
+}

@@ -1,0 +1,8 @@
+{
+  "pdfBaseUrl": "https://solar-licenses.gherbal-initiative.workers.dev/pdf/",
+  "scanBaseUrl": "/pages/",
+  "deadline": "2026-12-31",
+  "deadlineSources": ["annahar"],
+  "timeline": { "firstYear": 2017, "lastYear": 2026 },
+  "defaultLicenceId": 4
+}

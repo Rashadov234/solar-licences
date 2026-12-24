@@ -1,0 +1,16 @@
+{
+  "title": { "ar": "الرخص في نهاية", "en": "The licences at the end of" },
+  "intro": {
+    "ar": "كل حقل يمثل رخصة. حرّك السنة لترى ما تغيّر، وانقر على أي حقل لتفتح رخصته.",
+    "en": "Each plot stands for one licence. Move the year to see what changed, and click a plot to open its licence."
+  },
+  "cdnNote": {
+    "ar": "العقد الجديد السابع يعود إلى C.D.N. لا يظهر في المشهد لأن رخصتها غير معروفة.",
+    "en": "The seventh new contract belongs to C.D.N. It is not in the picture because its licence is unknown."
+  },
+  "eventsTitle": { "ar": "ماذا حصل في", "en": "What happened in" },
+  "noEvents": {
+    "ar": "لم نسجّل أي حدث في هذه السنة. كان الملف متوقفاً.",
+    "en": "We recorded no event this year. The file was stalled."
+  }
+}

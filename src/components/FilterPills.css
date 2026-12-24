@@ -1,0 +1,42 @@
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pill {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--ink);
+  font-weight: 700;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    transform 0.15s;
+}
+
+.pill:active {
+  transform: scale(0.95);
+}
+
+.pill[aria-pressed='true'] {
+  border-color: transparent;
+  background: var(--accent-gradient-deep);
+  box-shadow: var(--accent-glow);
+  color: #fff;
+}
+
+.pill-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-inline-end: 8px;
+  border-radius: 50%;
+}
+
+.pill[aria-pressed='true'] .pill-dot {
+  background: #fff !important; /* overrides the inline colour of the event type */
+}

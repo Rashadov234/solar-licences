@@ -1,0 +1,9 @@
+{
+  "title": { "ar": "كل المصادر", "en": "All sources" },
+  "intro": {
+    "ar": "ما نستنتجه نحن مذكور صراحة في موضعه.",
+    "en": "Anything we infer is marked as such where it appears."
+  },
+  "official": { "ar": "رسمية", "en": "Official" },
+  "media": { "ar": "إعلام وجهات أخرى", "en": "Media and third parties" }
+}

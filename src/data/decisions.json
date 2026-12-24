@@ -1,0 +1,156 @@
+{
+  "decisions": [
+    {
+      "id": "d17",
+      "number": "17",
+      "pageCount": 3,
+      "date": {
+        "ar": "9 تشرين الأول 2025",
+        "en": "9 October 2025"
+      },
+      "title": {
+        "ar": "نقل رخصتي RIMAT 15 وSibline",
+        "en": "RIMAT 15 and Sibline licences transferred"
+      },
+      "summary": {
+        "ar": "يوافق على نقل رخصة RIMAT 15 إلى PrimeSouth، وعلى حصص Sibline الجديدة، مع تأسيس شركة لكل مشروع.",
+        "en": "Approves moving RIMAT 15 to PrimeSouth and the new Sibline shares, with a project company for each."
+      }
+    },
+    {
+      "id": "d35",
+      "number": "35",
+      "pageCount": 3,
+      "date": {
+        "ar": "8 كانون الثاني 2026",
+        "en": "8 January 2026"
+      },
+      "title": {
+        "ar": "تصحيح منطقة Kfifane-Phoenix",
+        "en": "Kfifane-Phoenix region corrected"
+      },
+      "summary": {
+        "ar": "يصحّح خطأ جغرافياً في القرار 20 لعام 2024، ويؤكد انتقال الرخصة إلى Merit Invest.",
+        "en": "Fixes a geographic error in Decision 20 of 2024 and confirms the licence moved to Merit Invest."
+      }
+    },
+    {
+      "id": "d16",
+      "number": "16",
+      "pageCount": 3,
+      "date": {
+        "ar": "6 شباط 2026",
+        "en": "6 February 2026"
+      },
+      "title": {
+        "ar": "حصص ELECT-STC-SOLISTIS",
+        "en": "ELECT-STC-SOLISTIS shares"
+      },
+      "summary": {
+        "ar": "يوافق على انسحاب SOLISTIS وعلى الحصص الجديدة، ويفوّض الوزير تعديل العقد.",
+        "en": "Approves the exit of SOLISTIS and the new shares, and authorises the minister to amend the contract."
+      }
+    },
+    {
+      "id": "d3",
+      "number": "3",
+      "pageCount": 3,
+      "date": {
+        "ar": "4 حزيران 2026",
+        "en": "4 June 2026"
+      },
+      "title": {
+        "ar": "من E/ONE إلى EONE SAL",
+        "en": "From E/ONE to EONE SAL"
+      },
+      "summary": {
+        "ar": "يورد الحصص الأصلية والجديدة بالتفصيل، ويوافق على شركة المشروع.",
+        "en": "Lists the original and new shares in detail and approves the project company."
+      }
+    },
+    {
+      "id": "d3-13",
+      "number": "3-13",
+      "pageCount": 5,
+      "date": {
+        "ar": "3 أيلول 2026",
+        "en": "3 September 2026"
+      },
+      "title": {
+        "ar": "تعديل الملحقين 3 و23",
+        "en": "Schedules 3 and 23 amended"
+      },
+      "summary": {
+        "ar": "يأخذ المجلس علماً بتخفيف شروط ما قبل البناء، وبانتقال الصلاحيات إلى هيئة تنظيم الكهرباء.",
+        "en": "The Cabinet takes note of lighter pre-construction conditions and of powers moving to the electricity regulator."
+      }
+    },
+    {
+      "id": "d5-18",
+      "number": "5-18",
+      "pageCount": 4,
+      "date": {
+        "ar": "10 أيلول 2026",
+        "en": "10 September 2026"
+      },
+      "title": {
+        "ar": "إعفاء من رسم المواد المنتجة للنفايات",
+        "en": "Exemption from the waste levy"
+      },
+      "summary": {
+        "ar": "يعفي معدات المشاريع الأحد عشر من رسم مستحدث، لأن العقد يحمي الشركات من أي تغيير ضريبي.",
+        "en": "Exempts equipment for the 11 projects from a new levy, because the contract protects companies from tax changes."
+      }
+    }
+  ],
+  "missingDecisions": [
+    {
+      "number": "34",
+      "date": {
+        "ar": "12 أيار 2022",
+        "en": "12 May 2022"
+      },
+      "summary": {
+        "ar": "منح الرخص الإحدى عشرة: شروطها ومهلها وبند الحصرية.",
+        "en": "Granted the 11 licences: their terms, deadlines and exclusivity clause."
+      },
+      "knownFrom": "decision17"
+    },
+    {
+      "number": "20",
+      "date": {
+        "ar": "10 شباط 2024",
+        "en": "10 February 2024"
+      },
+      "summary": {
+        "ar": "نقل Kfifane-Phoenix إلى Merit Invest. قد يشمل رخصاً أخرى.",
+        "en": "Moved Kfifane-Phoenix to Merit Invest. It may cover other licences."
+      },
+      "knownFrom": "decision35"
+    },
+    {
+      "number": "18",
+      "date": {
+        "ar": "17 كانون الأول 2024",
+        "en": "17 December 2024"
+      },
+      "summary": {
+        "ar": "الأهم: قد يشرح دخول Innovative Group.",
+        "en": "The most important: it may explain how Innovative Group entered."
+      },
+      "knownFrom": "decision16"
+    },
+    {
+      "number": "11",
+      "date": {
+        "ar": "7 كانون الثاني 2025",
+        "en": "7 January 2025"
+      },
+      "summary": {
+        "ar": "تصحيح أخطاء مطبعية في القرار 18.",
+        "en": "Corrected typing errors in Decision 18."
+      },
+      "knownFrom": "decision16"
+    }
+  ]
+}

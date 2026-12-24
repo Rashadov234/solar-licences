@@ -1,0 +1,119 @@
+.lebanon-map {
+  display: block;
+  width: 100%;
+  max-height: 640px;
+}
+
+/* Regions */
+.map-region {
+  fill: #d9e8ef;
+  stroke: #fff;
+  stroke-width: 3;
+  cursor: pointer;
+  transition: fill 0.3s;
+}
+
+.map-region:hover {
+  fill: #c5dde7;
+}
+
+.map-region--selected,
+.map-region--selected:hover {
+  fill: #9fd2df;
+}
+
+.map-region--no-licence,
+.map-region--no-licence:hover {
+  fill: #e9eef3;
+  cursor: default;
+}
+
+/* Markers */
+.map-marker {
+  outline: 0;
+  cursor: pointer;
+}
+
+.map-marker-circle {
+  stroke: #fff;
+  stroke-width: 2.5;
+  transition: r 0.2s;
+}
+
+.map-marker-number {
+  fill: #fff;
+  font:
+    800 18px Cairo,
+    sans-serif;
+  pointer-events: none;
+  text-anchor: middle;
+}
+
+.map-marker--under-construction .map-marker-circle {
+  fill: #b86f00;
+}
+
+.map-marker--new-contract .map-marker-circle {
+  fill: #0a7f9c;
+}
+
+.map-marker--approved-only .map-marker-circle {
+  fill: #6f5fae;
+}
+
+.map-marker--media-only .map-marker-circle,
+.map-marker--no-information .map-marker-circle {
+  fill: #fff;
+  stroke: #64748b;
+  stroke-dasharray: 5 4;
+}
+
+.map-marker--media-only .map-marker-number,
+.map-marker--no-information .map-marker-number {
+  fill: var(--ink);
+}
+
+.map-marker--selected .map-marker-circle,
+.map-marker:focus-visible .map-marker-circle {
+  r: 26px;
+  stroke: var(--navy);
+  stroke-width: 4;
+}
+
+/* Legend */
+.map-legend {
+  display: grid;
+  gap: 4px;
+  margin: 12px 0 16px;
+  color: var(--body);
+  font-size: 13.5px;
+}
+
+.map-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.map-legend-dot {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+}
+
+.map-legend-dot--under-construction {
+  background: #b86f00;
+}
+
+.map-legend-dot--new-contract {
+  background: #0a7f9c;
+}
+
+.map-legend-dot--approved-only {
+  background: #6f5fae;
+}
+
+.map-legend-dot--no-information {
+  border: 1.5px dashed #64748b;
+}

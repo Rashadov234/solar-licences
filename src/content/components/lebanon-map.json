@@ -1,0 +1,15 @@
+{
+  "label": { "ar": "خريطة لبنان", "en": "Map of Lebanon" },
+  "legend": [
+    { "status": "under-construction" },
+    { "status": "new-contract" },
+    { "status": "approved-only" },
+    {
+      "status": "no-information",
+      "label": {
+        "ar": "لا عقد جديد، والمعلومات ناقصة",
+        "en": "No new contract, information incomplete"
+      }
+    }
+  ]
+}

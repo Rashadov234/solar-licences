@@ -1,0 +1,35 @@
+{
+  "title": { "ar": "أين أصبحت الرخص الإحدى عشرة", "en": "Where the 11 licences stand" },
+  "outOfAll": { "ar": "من 11", "en": "of 11" },
+  "figures": [
+    {
+      "title": { "ar": "تبدّل أصحابها أو حصصهم", "en": "Changed owners or shares" },
+      "count": 8,
+      "sources": ["decision17", "decision16", "decision3", "decision35", "alSifr"],
+      "linkedSection": "names"
+    },
+    {
+      "title": { "ar": "لها عقد جديد معلن", "en": "Have an announced new contract" },
+      "count": 7,
+      "sources": ["almodonOct2026", "businessNews"],
+      "linkedSection": "map"
+    },
+    {
+      "title": { "ar": "تجمعت لدى مجموعة CMA CGM", "en": "Gathered by the CMA CGM group" },
+      "count": 3,
+      "sources": ["energyMinistry", "alSifr"],
+      "linkedSection": "names"
+    }
+  ],
+  "deadline": {
+    "timeLeft": { "ar": "الوقت الباقي حتى انتهاء المهلة", "en": "Time left before the deadline" },
+    "passed": { "ar": "انتهت المهلة المعلنة", "en": "The announced deadline has passed" },
+    "note": {
+      "ar": "المهلة المعلنة: 31 كانون الأول 2026.",
+      "en": "Announced deadline: 31 December 2026."
+    },
+    "day": { "ar": "يوم", "en": "day" },
+    "days": { "ar": "أيام", "en": "days" },
+    "linkedSection": "timeline"
+  }
+}

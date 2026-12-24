@@ -1,0 +1,73 @@
+{
+  "title": {
+    "ar": "كيف تنتقل الرخصة من شركة إلى أخرى",
+    "en": "How a licence moves from one company to another"
+  },
+  "intro": {
+    "ar": "يفرض العقد موافقة مجلس الوزراء على نقل الرخصة أو على تغيير أكثر من 51% من الحصص. المثال: رخصة Sibline.",
+    "en": "The contract requires Cabinet approval to transfer a licence or change more than 51% of its shares. The example is the Sibline licence."
+  },
+  "introSources": ["decision3"],
+  "steps": [
+    {
+      "title": { "ar": "كتاب إلى الوزارة", "en": "A letter to the ministry" },
+      "text": {
+        "ar": "يبلغ التحالف وزارة الطاقة نيته نقل الرخصة أو تعديل الحصص.",
+        "en": "The consortium tells the Energy Ministry it wants to transfer the licence or change shares."
+      },
+      "example": { "ar": "4 حزيران 2025", "en": "4 June 2025" },
+      "sources": ["decision17"]
+    },
+    {
+      "title": { "ar": "قرار مجلس الوزراء", "en": "A Cabinet decision" },
+      "text": {
+        "ar": "ترفع الوزارة الطلب، ويوافق المجلس.",
+        "en": "The ministry submits the request and the Cabinet approves it."
+      },
+      "example": { "ar": "9 تشرين الأول 2025", "en": "9 October 2025" },
+      "sources": ["decision17"]
+    },
+    {
+      "title": { "ar": "شركة جديدة", "en": "A new company" },
+      "text": {
+        "ar": "يؤسس المالكون شركة خاصة بالمشروع. لهذا تظهر أسماء جديدة.",
+        "en": "The owners set up a company for the project alone. This is why new names appear."
+      },
+      "example": { "ar": "CarbonZero", "en": "CarbonZero" },
+      "sources": ["carbonZeroStatement", "businessNews"]
+    },
+    {
+      "title": { "ar": "عقد جديد", "en": "A new contract" },
+      "text": {
+        "ar": "ينتقل العقد القديم إلى الشركة الجديدة، ويُعدّل ويُعاد صوغه.",
+        "en": "The old contract passes to the new company, amended and rewritten."
+      },
+      "example": { "ar": "18 كانون الأول 2026", "en": "18 December 2026" },
+      "sources": ["carbonZeroStatement", "businessNews"]
+    }
+  ],
+  "termsTitle": { "ar": "ثلاث كلمات تتكرر", "en": "Three terms you will meet" },
+  "terms": [
+    {
+      "term": { "ar": "الرخصة", "en": "Licence" },
+      "meaning": {
+        "ar": "إذن من الدولة بإنتاج الكهرباء. لا تعني وجود محطة أو تمويل.",
+        "en": "Permission from the state to produce power. It does not mean a plant or financing exists."
+      }
+    },
+    {
+      "term": { "ar": "عقد شراء الطاقة (PPA)", "en": "Power purchase agreement (PPA)" },
+      "meaning": {
+        "ar": "عقد تبيع الشركة بموجبه الكهرباء لمؤسسة كهرباء لبنان بسعر ثابت.",
+        "en": "The contract under which the company sells power to Electricité du Liban at a fixed price."
+      }
+    },
+    {
+      "term": { "ar": "شركة المشروع (SPV)", "en": "Project company (SPV)" },
+      "meaning": {
+        "ar": "شركة تُؤسَّس لمحطة واحدة، وقد تحمل اسماً لا يشبه اسم مالكيها.",
+        "en": "A company set up for one plant. Its name may look nothing like its owners’ names."
+      }
+    }
+  ]
+}

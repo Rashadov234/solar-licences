@@ -1,0 +1,92 @@
+{
+  "title": { "ar": "من دفع لمن؟", "en": "Who paid whom?" },
+  "transferPrices": {
+    "title": {
+      "ar": "سعران معلنان فقط بين الشركات",
+      "en": "Only two prices between companies are public"
+    },
+    "bars": [
+      {
+        "label": {
+          "ar": "بيع رخصة Dawtec-Looop-Staunch",
+          "en": "Sale of the Dawtec-Looop-Staunch licence"
+        },
+        "value": 380000,
+        "valueLabel": "$380,000"
+      },
+      {
+        "label": { "ar": "خروج Arina Energy من Sibline", "en": "Arina Energy's exit from Sibline" },
+        "value": 180000,
+        "valueLabel": "$180,000"
+      }
+    ],
+    "text": {
+      "ar": "يقدّر الوزير السابق فياض قيمة عمليات النقل بين 100 و300 ألف دولار، ويصفها بأنها تعويض عن العمل التحضيري.",
+      "en": "Former minister Fayad estimates transfers at USD 100,000 to 300,000 and describes them as compensation for preparatory work."
+    },
+    "sources": ["alAraby", "alSifr"]
+  },
+  "powerPrices": {
+    "title": { "ar": "سعر الكهرباء الذي تدفعه الدولة", "en": "What the state pays for the power" },
+    "bars": [
+      {
+        "label": { "ar": "البقاع وبعلبك الهرمل", "en": "Bekaa and Baalbek-Hermel" },
+        "value": 5.7,
+        "valueLabel": { "ar": "5.70 سنت للكيلوواط ساعة", "en": "5.70 cents per kWh" }
+      },
+      {
+        "label": { "ar": "بقية المناطق", "en": "Other regions" },
+        "value": 6.27,
+        "valueLabel": { "ar": "6.27 سنت للكيلوواط ساعة", "en": "6.27 cents per kWh" }
+      }
+    ],
+    "text": {
+      "ar": "تشتري مؤسسة كهرباء لبنان الإنتاج مدة 25 عاماً. في شروط 2022، يُدفع 70% بالدولار و30% بالليرة على سعر «صيرفة». شروط الدفع في العقود الجديدة غير منشورة.",
+      "en": "Electricité du Liban buys the output for 25 years. Under the 2022 terms, 70% is paid in dollars and 30% in pounds at the Sayrafa rate. Payment terms in the new contracts are not published."
+    },
+    "sources": ["lcec", "lorientSep2025"]
+  },
+  "paidToState": {
+    "title": {
+      "ar": "ماذا دفعت الشركات للدولة؟ لا وثيقة",
+      "en": "What did companies pay the state? No document found"
+    },
+    "text": {
+      "ar": "لم نجد وثيقة تثبت دفع بدل للرخص، ولا وثيقة تنفي ذلك. تنص المادة 20 من القانون 462/2002 على تحديد البدلات بمراسيم. ويقول الباحث مارك أيوب إن العقود لا تفرض رسماً للخزينة عند النقل.",
+      "en": "We found no document showing a payment for the licences, and none ruling it out. Article 20 of Law 462/2002 says charges are to be set by decree. Researcher Mark Ayoub says the contracts impose no treasury fee on transfers."
+    },
+    "sources": ["law462", "alAraby"]
+  },
+  "possibleOutput": {
+    "title": { "ar": "ماذا قد تنتج المحطات؟", "en": "What could the plants produce?" },
+    "millionKwhPerYear": 246,
+    "caption": {
+      "ar": "مليون كيلوواط ساعة سنوياً من المحطات الإحدى عشرة، بحسابنا. اليوم تنتج صفراً.",
+      "en": "million kWh a year from all 11 plants, by our calculation. Today they produce none."
+    },
+    "text": {
+      "ar": "تتوقع CMA CGM أن تنتج محطاتها الثلاث نحو 67 مليون كيلوواط ساعة سنوياً، وأن تتجاوز كلفتها 30 مليون دولار. وقدّرت أنها تكفي أكثر من 22 ألف منزل. طبّقنا المعدل نفسه على المحطات كلها.",
+      "en": "CMA CGM expects its three plants to produce about 67 million kWh a year and to cost more than USD 30 million. It estimated they could supply over 22,000 homes. We applied the same rate to all the plants."
+    },
+    "sources": ["dailyBeirut", "lorientDec2026"]
+  },
+  "debateTitle": { "ar": "هل كان النقل مبرراً؟", "en": "Were the transfers justified?" },
+  "arguments": [
+    {
+      "title": { "ar": "حجة المدافعين عن النقل", "en": "The case for the transfers" },
+      "text": {
+        "ar": "يرى فياض أن أزمة 2019 سبب التأخير، وأن النقل يفيد الطرفين. وتؤكد CMA CGM أن التعرفة والمدة والضمانات لم تتغير. وتعتبر الوزارة استمرار الرخص ضرورياً للتمويل.",
+        "en": "Fayad blames the 2019 crisis for the delay and says transfers benefit both sides. CMA CGM says the price, duration and guarantees did not change. The ministry sees keeping the licences alive as necessary for financing."
+      },
+      "sources": ["alAraby", "decision3_13"]
+    },
+    {
+      "title": { "ar": "حجة المنتقدين", "en": "The case against" },
+      "text": {
+        "ar": "يرى مارك أيوب أن رخصاً عامة تحوّلت إلى أصول تُباع وتتركز في شركات أقل. ويقول المحامي علي سويدان إن لا أساس للتمديد التلقائي. ويرى غسان بيضون أن طول المدة كان يستوجب إعادة تحقق أو مناقصة جديدة.",
+        "en": "Mark Ayoub argues that public licences became assets for sale, held by fewer companies. Lawyer Ali Swaidan says there is no basis for automatic extensions. Ghassan Baydoun says the delay called for a new check or a new tender."
+      },
+      "sources": ["alAraby"]
+    }
+  ]
+}

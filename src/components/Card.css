@@ -1,0 +1,55 @@
+.card {
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.card--missing {
+  border: 1.5px dashed var(--red);
+  background: #fffafa;
+  box-shadow: none;
+}
+
+.card-title {
+  font-size: 20px;
+}
+
+.card p {
+  margin-top: 8px;
+  color: var(--body);
+}
+
+.card-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.card-columns .card {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sources sit at the bottom, so that neighbouring cards line up */
+.card-columns .source-list {
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.card-columns .source-list--stacked {
+  margin-top: 0;
+}
+
+@media (max-width: 820px) {
+  .card-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .card {
+    padding: 16px;
+  }
+}

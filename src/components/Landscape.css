@@ -1,0 +1,78 @@
+.landscape {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: linear-gradient(180deg, #eef8fb, #fff);
+  box-shadow: var(--shadow);
+  direction: ltr;
+}
+
+.landscape > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.landscape-clouds {
+  animation: landscape-clouds-drift 60s linear infinite alternate;
+}
+
+@keyframes landscape-clouds-drift {
+  to {
+    transform: translateX(260px);
+  }
+}
+
+.landscape-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 12px 0 16px;
+  color: var(--body);
+  font-size: 13.5px;
+}
+
+.landscape-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.landscape-swatch {
+  flex: none;
+  width: 18px;
+  height: 13px;
+  border: 1.5px solid var(--navy);
+  border-radius: 3px;
+}
+
+.landscape-swatch--planned {
+  border-style: dashed;
+  border-color: #7b8fa6;
+}
+
+.landscape-swatch--new-owner {
+  border-color: var(--accent-deep);
+  background: var(--accent-deep);
+}
+
+.landscape-swatch--new-contract {
+  border-color: var(--accent-deep);
+  background: #bfe3ec;
+}
+
+.landscape-swatch--under-construction {
+  border-color: var(--orange);
+  background: var(--navy);
+}
+
+/* On phones the picture keeps its size and scrolls sideways */
+@media (max-width: 640px) {
+  .landscape {
+    overflow-x: auto;
+  }
+
+  .landscape > svg {
+    width: 820px;
+  }
+}

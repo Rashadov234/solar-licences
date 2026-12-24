@@ -1,0 +1,134 @@
+{
+  "missingDocuments": [
+    {
+      "title": {
+        "ar": "عقد C.D.N",
+        "en": "The C.D.N contract"
+      },
+      "question": {
+        "ar": "أي رخصة تحمل؟ ومن يملكها؟",
+        "en": "Which licence does it hold? Who owns it?"
+      },
+      "heldBy": {
+        "ar": "وزارة الطاقة والمياه",
+        "en": "Ministry of Energy and Water"
+      }
+    },
+    {
+      "title": {
+        "ar": "نصوص العقود الموقّعة",
+        "en": "The signed contracts"
+      },
+      "question": {
+        "ar": "السعر وشروط الدفع والضمانات في العقود الجديدة.",
+        "en": "Price, payment terms and guarantees in the new contracts."
+      },
+      "heldBy": {
+        "ar": "وزارة الطاقة والمياه",
+        "en": "Ministry of Energy and Water"
+      }
+    },
+    {
+      "title": {
+        "ar": "ما دفعته الشركات للدولة",
+        "en": "What the companies paid the state"
+      },
+      "question": {
+        "ar": "بدلات الترخيص والضمانات ورسوم النقل، إن وُجدت.",
+        "en": "Licence charges, guarantees and transfer fees, if any."
+      },
+      "heldBy": {
+        "ar": "وزارتا الطاقة والمالية",
+        "en": "Ministries of Energy and Finance"
+      }
+    },
+    {
+      "title": {
+        "ar": "وثيقة تمديد المهلة",
+        "en": "The deadline extension"
+      },
+      "question": {
+        "ar": "من مدّد المهلة حتى نهاية 2026، وبأي سند قانوني؟",
+        "en": "Who extended it to the end of 2026, and on what legal basis?"
+      },
+      "heldBy": {
+        "ar": "وزارة الطاقة والمياه",
+        "en": "Ministry of Energy and Water"
+      }
+    },
+    {
+      "title": {
+        "ar": "إفادات تجارية حديثة",
+        "en": "Recent register extracts"
+      },
+      "question": {
+        "ar": "المالكون الفعليون لـC.D.N وInnovative Group وMetrix.",
+        "en": "The actual owners of C.D.N, Innovative Group and Metrix."
+      },
+      "heldBy": {
+        "ar": "السجل التجاري",
+        "en": "Commercial register"
+      }
+    }
+  ],
+  "sourceDisagreements": [
+    {
+      "title": {
+        "ar": "هل الرخص حصرية؟",
+        "en": "Are the licences exclusive?"
+      },
+      "text": {
+        "ar": "ينقل القرار 16 عن القرار 34 أن بند الحصرية «يُراعى». وتنقل القرارات 3 و3-13 و5-18 أنه «يُلغى».",
+        "en": "Decision 16 quotes Decision 34 as saying exclusivity is “observed”. Decisions 3, 3-13 and 5-18 quote it as “cancelled”."
+      },
+      "sources": [
+        "decision16",
+        "decision3",
+        "decision3_13",
+        "decision5_18"
+      ]
+    },
+    {
+      "title": {
+        "ar": "كم رخصة تبدّلت؟",
+        "en": "How many licences changed?"
+      },
+      "text": {
+        "ar": "يحصي «صفر» سبعاً. نحصي ثماني، لأننا نضيف ELECT-STC-SOLISTIS بناءً على القرار 16.",
+        "en": "Al Sifr counts seven. We count eight, because Decision 16 adds ELECT-STC-SOLISTIS."
+      },
+      "sources": [
+        "alSifr",
+        "decision16"
+      ]
+    },
+    {
+      "title": {
+        "ar": "كم تكلّف المشاريع؟",
+        "en": "What do the projects cost?"
+      },
+      "text": {
+        "ar": "نحو 99 مليون دولار بحسب L'Orient Today، ونحو 200 مليون بحسب المدن.",
+        "en": "About USD 99 million according to L'Orient Today, about 200 million according to Al-Modon."
+      },
+      "sources": [
+        "lorientMay2023",
+        "almodonNov2025"
+      ]
+    },
+    {
+      "title": {
+        "ar": "كم طلباً وصل في 2017؟",
+        "en": "How many replies in 2017?"
+      },
+      "text": {
+        "ar": "265 بحسب IRENA، و264 بحسب الوزير فياض.",
+        "en": "265 according to IRENA, 264 according to Minister Fayad."
+      },
+      "sources": [
+        "irena",
+        "cabinetStatement2022"
+      ]
+    }
+  ]
+}

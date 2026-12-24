@@ -1,0 +1,17 @@
+{
+  "title": {
+    "ar": "15 ميغاواط لكل رخصة، 165 في المجموع",
+    "en": "15 megawatts per licence, 165 in total"
+  },
+  "intro": {
+    "ar": "انقر على رقم في الخريطة لترى كل مواصفات الرخصة. موقع بينو (4) وحده تقريبي على الخريطة. أما بقية الأرقام فتدل على المنطقة فقط، لأن المواقع لم تُنشر رسمياً.",
+    "en": "Click a number on the map to see everything about that licence. Only Bino (4) sits near its real location. The other numbers mark the region, because exact sites have not been officially published."
+  },
+  "regionsTitle": { "ar": "القدرة والسعر بحسب المنطقة", "en": "Capacity and price by region" },
+  "megawatts": { "ar": "ميغاواط", "en": "MW" },
+  "pricePerKwh": {
+    "ar": "{price} سنت للكيلوواط ساعة",
+    "en": "{price} US cents per kWh"
+  },
+  "sources": ["lcec", "cabinetStatement2022", "energyMinistry"]
+}

@@ -1,0 +1,28 @@
+.badge {
+  display: inline-block;
+  align-self: start;
+  padding: 1px 10px;
+  border-radius: 13px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.badge--teal {
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+}
+
+.badge--orange {
+  background: var(--orange-soft);
+  color: var(--orange-ink);
+}
+
+.badge--red {
+  background: var(--red-soft);
+  color: var(--red-ink);
+}
+
+.badge--neutral {
+  background: var(--line);
+  color: var(--body);
+}

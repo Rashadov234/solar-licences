@@ -1,0 +1,20 @@
+{
+  "title": {
+    "ar": "عشرة قرارات لمجلس الوزراء، أربعة منها لم نجد نصها",
+    "en": "Ten Cabinet decisions, four of which we could not find"
+  },
+  "intro": {
+    "ar": "انقر على أي قرار لقراءته كاملاً كما صدر.",
+    "en": "Click any decision to read it in full, as issued. The documents are in Arabic."
+  },
+  "decision": { "ar": "القرار", "en": "Decision" },
+  "readDecision": {
+    "ar": "اقرأ القرار ({pages} صفحات)",
+    "en": "Read the decision ({pages} pages)"
+  },
+  "notFound": {
+    "ar": "لم نجد النص الرسمي لهذا القرار",
+    "en": "We could not find the official text of this decision"
+  },
+  "knownFrom": { "ar": "نعرف به من:", "en": "We know of it from:" }
+}

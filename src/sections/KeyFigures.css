@@ -1,0 +1,31 @@
+.licence-icons {
+  display: flex;
+  gap: 3px;
+  margin: 4px 0;
+  color: var(--accent);
+}
+
+.licence-icon {
+  flex: 1;
+  max-width: 24px;
+  aspect-ratio: 1;
+}
+
+.licence-icon--off {
+  color: var(--muted);
+  opacity: 0.2;
+  transform: scale(0.8);
+}
+
+.deadline-number {
+  color: var(--red-ink);
+  font-size: 52px;
+}
+
+.key-figure-link {
+  margin-top: auto;
+  padding-top: 6px;
+  color: var(--accent-deep);
+  font-size: 15px;
+  font-weight: 700;
+}

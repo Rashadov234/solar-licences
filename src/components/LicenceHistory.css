@@ -1,0 +1,173 @@
+.licence-history {
+  margin-bottom: 14px;
+}
+
+.licence-history-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin-bottom: 16px;
+}
+
+.licence-history-header .badge {
+  align-self: center;
+}
+
+.licence-history-name {
+  font-size: 21px;
+}
+
+.licence-history-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  margin-inline-start: auto;
+  font-size: 14.5px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.licence-history-link:hover {
+  text-decoration: underline;
+}
+
+.card .licence-history-note {
+  max-width: 85ch;
+  margin-top: 12px;
+}
+
+/* Steps from one holder to the next */
+.ownership-steps {
+  display: flex;
+  align-items: stretch;
+}
+
+.ownership-step {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--tint);
+}
+
+.ownership-step--latest {
+  border-color: #c9e5ed;
+  background: var(--accent-soft);
+}
+
+.ownership-step--missing {
+  border: 1.5px dashed var(--red);
+}
+
+.ownership-step .badge {
+  margin-top: 8px;
+}
+
+.ownership-step .source-list {
+  margin-top: auto;
+}
+
+.ownership-arrow {
+  display: grid;
+  flex: 0 0 38px;
+  place-items: center;
+  color: var(--accent-deep);
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.ownership-arrow::before {
+  content: '→';
+}
+
+[dir='rtl'] .ownership-arrow::before {
+  content: '←';
+}
+
+.ownership-when {
+  color: var(--muted);
+  font-size: 13.5px;
+}
+
+.ownership-holder {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+/* Shares */
+.share-bar {
+  display: flex;
+  gap: 2px;
+  height: 14px;
+  margin: 10px 0 8px;
+  overflow: hidden;
+  border-radius: 7px;
+}
+
+.share-bar-part {
+  background: var(--navy);
+}
+
+.share-bar-part:nth-child(2) {
+  background: #4d6b8f;
+}
+
+.share-bar-part:nth-child(n + 3) {
+  background: #8196ad;
+}
+
+.share-bar .share-bar-part--new {
+  background: var(--accent);
+}
+
+/* A second new shareholder gets a lighter blue */
+.share-bar .share-bar-part--new ~ .share-bar-part--new {
+  background: var(--accent-light);
+}
+
+.shareholders {
+  margin: 0;
+  padding: 0;
+  font-size: 14.5px;
+  list-style: none;
+}
+
+.shareholder {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.shareholder-name--new::before {
+  content: '';
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-inline-end: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* <bdi> wraps the percentages, and the company names, which are not translated */
+.shareholder bdi {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 820px) {
+  .ownership-steps {
+    flex-direction: column;
+  }
+
+  .ownership-arrow {
+    flex: 0 0 32px;
+  }
+
+  .ownership-steps .ownership-arrow::before {
+    content: '↓';
+  }
+}

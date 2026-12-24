@@ -1,0 +1,201 @@
+{
+  "decision17": {
+    "kind": "official",
+    "name": {
+      "ar": "القرار 17، 9/10/2025",
+      "en": "Decision 17, 9 Oct 2025"
+    },
+    "documentId": "d17"
+  },
+  "decision35": {
+    "kind": "official",
+    "name": {
+      "ar": "القرار 35، 8/1/2026",
+      "en": "Decision 35, 8 Jan 2026"
+    },
+    "documentId": "d35"
+  },
+  "decision16": {
+    "kind": "official",
+    "name": {
+      "ar": "القرار 16، 6/2/2026",
+      "en": "Decision 16, 6 Feb 2026"
+    },
+    "documentId": "d16"
+  },
+  "decision3": {
+    "kind": "official",
+    "name": {
+      "ar": "القرار 3، 4/6/2026",
+      "en": "Decision 3, 4 Jun 2026"
+    },
+    "documentId": "d3"
+  },
+  "decision3_13": {
+    "kind": "official",
+    "name": {
+      "ar": "القرار 3-13، 3/9/2026",
+      "en": "Decision 3-13, 3 Sep 2026"
+    },
+    "documentId": "d3-13"
+  },
+  "decision5_18": {
+    "kind": "official",
+    "name": {
+      "ar": "القرار 5-18، 10/9/2026",
+      "en": "Decision 5-18, 10 Sep 2026"
+    },
+    "documentId": "d5-18"
+  },
+  "cabinetStatement2022": {
+    "kind": "statement",
+    "name": {
+      "ar": "بيان جلسة 12/5/2022",
+      "en": "Cabinet press statement, 12 May 2022"
+    },
+    "documentId": "cabinet-statement-2022"
+  },
+  "carbonZeroStatement": {
+    "kind": "statement",
+    "name": {
+      "ar": "بيان وزارة الطاقة عن CarbonZero",
+      "en": "Energy Ministry statement on CarbonZero"
+    }
+  },
+  "energyMinistry": {
+    "kind": "official",
+    "name": {
+      "ar": "وزارة الطاقة والمياه",
+      "en": "Ministry of Energy and Water"
+    },
+    "url": "https://www.energyandwater.gov.lb/ar/details/101048/%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%B9%D9%82%D9%88%D8%AF-%D8%B4%D8%B1%D8%A7-%D8%B7%D8%A7%D9%82%D8%A9-%D9%85%D8%B9-CMA-CGM%D9%85%D8%A7%D9%84%D9%83%D8%A9-%D8%B1%D8%AE%D8%B5-%D9%84%D8%A7%D9%86%D8%B4%D8%A7-%D9%85%D8%B2%D8%A7%D8%B1%D8%B9-%D8%B7%D8%A7%D9%82%D8%A9-%D8%B4%D9%85%D8%B3%D9%8A%D8%A9"
+  },
+  "lcec": {
+    "kind": "official",
+    "name": {
+      "ar": "المركز اللبناني لحفظ الطاقة",
+      "en": "Lebanese Center for Energy Conservation"
+    },
+    "url": "https://lcec.org.lb/node/12857"
+  },
+  "law462": {
+    "kind": "official",
+    "name": {
+      "ar": "القانون 462/2002",
+      "en": "Law 462/2002"
+    },
+    "url": "http://www.legiliban.ul.edu.lb/LawView.aspx?opt&LawID=197522&TYPE=PRINT&language=ar"
+  },
+  "irena": {
+    "kind": "media",
+    "name": {
+      "ar": "IRENA، 2020",
+      "en": "IRENA, 2020"
+    },
+    "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Jun/IRENA_Outlook_Lebanon_2020.pdf"
+  },
+  "alSifr": {
+    "kind": "media",
+    "name": {
+      "ar": "صفر، حزيران 2026",
+      "en": "Al Sifr, June 2026"
+    },
+    "url": "https://alsifr.org/political-economy-solar-panel-licenses-lebanon"
+  },
+  "alAraby": {
+    "kind": "media",
+    "name": {
+      "ar": "العربي الجديد عبر LIMS",
+      "en": "Al-Araby Al-Jadeed via LIMS"
+    },
+    "url": "https://limslb.com/news-60764/"
+  },
+  "lorientMay2023": {
+    "kind": "media",
+    "name": {
+      "ar": "L'Orient Today، أيار 2023",
+      "en": "L'Orient Today, May 2023"
+    },
+    "url": "https://today.lorientlejour.com/article/1336776/lebanon-finally-signs-contracts-to-build-11-solar-farms.html"
+  },
+  "lorientSep2025": {
+    "kind": "media",
+    "name": {
+      "ar": "L'Orient Today، أيلول 2025",
+      "en": "L'Orient Today, Sep 2025"
+    },
+    "url": "https://today.lorientlejour.com/article/1478535/energy-ministry-signs-solar-power-purchase-agreements-with-cma-cgm.html"
+  },
+  "lorientDec2026": {
+    "kind": "media",
+    "name": {
+      "ar": "L'Orient Today، كانون الأول 2026",
+      "en": "L'Orient Today, Dec 2026"
+    },
+    "url": "https://today.lorientlejour.com/article/1556758/saddi-and-cma-cgm-launch-15-megawatt-solar-farm-project-in-akkar.html"
+  },
+  "almodonSep2025": {
+    "kind": "media",
+    "name": {
+      "ar": "المدن، 23/9/2025",
+      "en": "Al-Modon, 23 Sep 2025"
+    },
+    "url": "https://www.almodon.com/economy/2025/09/23/%D8%B3%D9%8E%D8%AD%D8%A8%D9%8F-%D8%B1%D9%8F%D8%AE%D8%B5-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%B4%D9%85%D8%B3%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%91%D9%8F%D8%B1%D8%AC-%D8%A7%D9%84%D8%AF%D9%84%D9%88-%D9%85%D8%AB%D9%82%D9%88%D8%A8"
+  },
+  "almodonNov2025": {
+    "kind": "media",
+    "name": {
+      "ar": "المدن، 25/11/2025",
+      "en": "Al-Modon, 25 Nov 2025"
+    },
+    "url": "https://www.almodon.com/economy/2025/11/25/%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85%D8%B9-%D8%A8%D8%B1%D8%A7%D9%8A%D9%85-%D8%B3%D8%A7%D9%88%D8%AB-%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%85%D8%A7%D8%B0%D8%A7-%D8%B9%D9%86-%D9%85%D9%84%D9%81%D8%A7%D8%AA%D9%87%D8%A7"
+  },
+  "almodonOct2026": {
+    "kind": "media",
+    "name": {
+      "ar": "المدن، 8/10/2026",
+      "en": "Al-Modon, 8 Oct 2026"
+    },
+    "url": "https://www.almodon.com/economy/2026/10/08/%D8%B5%D8%AF%D9%8A-%D9%8A%D9%88%D9%82%D8%B9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%AA%D9%8A%D9%86-%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%8A-%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1-%D9%85%D9%86-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%B4%D9%85%D8%B3%D9%8A%D8%A9"
+  },
+  "annahar": {
+    "kind": "media",
+    "name": {
+      "ar": "النهار، 17/9/2026",
+      "en": "Annahar, 17 Sep 2026"
+    },
+    "url": "https://www.annahar.com/economy/346646/165-%D9%85%D9%8A%D8%BA%D8%A7%D9%88%D8%A7%D8%B7-%D8%B4%D9%85%D8%B3%D9%8A%D8%A9-%D9%88226-%D9%85%D9%8A%D8%BA%D8%A7%D9%88%D8%A7%D8%B7-%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%AD-%D8%B1%D8%AE%D8%B5-%D8%AA%D9%86%D8%AA%D8%B8%D8%B1-%D8%A7%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D9%88%D8%A3%D8%AE%D8%B1%D9%89-%D9%86%D8%AD%D9%88-%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0"
+  },
+  "dailyBeirut": {
+    "kind": "media",
+    "name": {
+      "ar": "Daily Beirut، 4/12/2026",
+      "en": "Daily Beirut, 4 Dec 2026"
+    },
+    "url": "https://dailybeirut.com/en/lebanon-news/from-akkar-launch-of-lebanons-largest-solar-power-plant/"
+  },
+  "businessNews": {
+    "kind": "media",
+    "name": {
+      "ar": "BusinessNews، 19/12/2026",
+      "en": "BusinessNews, 19 Dec 2026"
+    },
+    "url": "https://www.businessnews.com.lb/cms/Story/StoryDetails.aspx?ItemID=12565"
+  },
+  "energyNews": {
+    "kind": "media",
+    "name": {
+      "ar": "Energynews، 12/10/2026",
+      "en": "Energynews, 12 Oct 2026"
+    },
+    "url": "https://energynews.pro/en/lebanon-signs-amended-power-purchase-agreements-with-cdn-and-eone"
+  },
+  "enmaeya": {
+    "kind": "media",
+    "name": {
+      "ar": "إنماء، أيلول 2025",
+      "en": "Enmaeya, Sep 2025"
+    },
+    "url": "https://enmaeya.com/en/news/68d50b4eb1d8a9ca645c71c3-lebanon-signs-major-solar-energy-projects-with-cma-cgm"
+  }
+}

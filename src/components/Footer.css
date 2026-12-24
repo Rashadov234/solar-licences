@@ -1,0 +1,23 @@
+.footer {
+  padding-block: 28px 34px;
+  border-top: 1px solid var(--line);
+  background: var(--tint);
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 14px 32px;
+}
+
+.logo.footer-logo {
+  width: 92px;
+}
+
+.footer-credits {
+  max-width: 90ch;
+  margin-bottom: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}

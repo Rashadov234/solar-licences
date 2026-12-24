@@ -1,0 +1,68 @@
+.funnel {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0 clamp(8px, 1.8vw, 24px);
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+/* Subgrid: all dots end on one line, and all texts start on the next */
+.funnel-stage {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+}
+
+.funnel-dots {
+  display: block;
+  align-self: end;
+  width: 100%;
+  height: auto;
+}
+
+.funnel-stage-text {
+  display: flex;
+  flex-direction: column;
+  padding-top: 10px;
+}
+
+.funnel-count {
+  color: var(--accent);
+  font-size: clamp(26px, 3.4vw, 42px);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.funnel-label {
+  font-size: 14.5px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.funnel-period {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.funnel .source-list {
+  margin-top: 4px;
+}
+
+.funnel .source-name {
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+@media (max-width: 640px) {
+  .funnel {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding: 16px;
+  }
+
+  .funnel-stage:nth-child(n + 5) {
+    margin-top: 18px;
+  }
+}

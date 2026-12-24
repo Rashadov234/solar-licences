@@ -1,0 +1,9 @@
+.page-section {
+  padding-block: 52px;
+  scroll-margin-top: 58px; /* height of the sticky menu */
+}
+
+.page-section--tinted {
+  border-block: 1px solid var(--line);
+  background: var(--tint);
+}

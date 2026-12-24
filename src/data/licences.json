@@ -1,0 +1,628 @@
+{
+  "notPublished": {
+    "ar": "غير منشور",
+    "en": "Not published"
+  },
+  "statuses": {
+    "under-construction": {
+      "label": {
+        "ar": "بدأ البناء",
+        "en": "Under construction"
+      },
+      "badgeTone": "orange"
+    },
+    "new-contract": {
+      "label": {
+        "ar": "وُقّع عقد جديد",
+        "en": "New contract signed"
+      },
+      "badgeTone": "teal"
+    },
+    "approved-only": {
+      "label": {
+        "ar": "وافق المجلس، ولم يُعلن عقد",
+        "en": "Cabinet approved, no contract announced"
+      },
+      "badgeTone": "neutral"
+    },
+    "media-only": {
+      "label": {
+        "ar": "تغيّر بحسب الصحافة فقط",
+        "en": "Change reported by media only"
+      },
+      "badgeTone": "red"
+    },
+    "no-information": {
+      "label": {
+        "ar": "لا معلومات عن أي تغيير",
+        "en": "No information on any change"
+      },
+      "badgeTone": "neutral"
+    }
+  },
+  "licences": [
+    {
+      "id": 1,
+      "originalName": "Joun PV",
+      "currentHolder": "Merit Invest (CMA CGM)",
+      "region": "mount-lebanon",
+      "status": "new-contract",
+      "ownerChangedIn": 2024,
+      "newContractIn": 2025,
+      "ownershipSteps": [
+        {
+          "when": {
+            "ar": "2022",
+            "en": "2022"
+          },
+          "name": "Joun PV"
+        },
+        {
+          "when": {
+            "ar": "2024",
+            "en": "2024"
+          },
+          "name": "Merit Invest (CMA CGM)",
+          "officialTextMissing": true
+        }
+      ],
+      "cabinetApproval": {
+        "ar": "نص الموافقة غير متوافر. الانتقال موثّق صحفياً",
+        "en": "Approval text not found. The transfer is documented by media"
+      },
+      "cabinetApprovalMissing": true,
+      "newContract": {
+        "ar": "23 أيلول 2025",
+        "en": "23 September 2025"
+      },
+      "transferPrice": null,
+      "site": {
+        "ar": "قيد البحث عن موقع، بحسب معلومات أيلول 2025",
+        "en": "Still seeking a site, as of September 2025"
+      },
+      "sources": [
+        "lcec",
+        "alSifr",
+        "lorientSep2025",
+        "enmaeya"
+      ]
+    },
+    {
+      "id": 2,
+      "originalName": "Sibline Solar Farm",
+      "currentHolder": "CarbonZero",
+      "region": "mount-lebanon",
+      "status": "new-contract",
+      "ownerChangedIn": 2019,
+      "newContractIn": 2026,
+      "ownershipSteps": [
+        {
+          "when": {
+            "ar": "الأصل",
+            "en": "Original"
+          },
+          "name": "Sibline Solar Farm",
+          "shareholders": [
+            {
+              "name": "Arina Energy",
+              "percent": 49
+            },
+            {
+              "name": "MAN Enterprise",
+              "percent": 40
+            },
+            {
+              "name": "IBC Solar",
+              "percent": 11
+            }
+          ]
+        },
+        {
+          "when": {
+            "ar": "تشرين الأول 2019",
+            "en": "October 2019"
+          },
+          "name": "Sibline Solar Farm",
+          "shareholders": [
+            {
+              "name": "Arina Energy",
+              "percent": 60
+            },
+            {
+              "name": "MAN Enterprise",
+              "percent": 40
+            }
+          ]
+        },
+        {
+          "when": {
+            "ar": "القرار 17، تشرين الأول 2025",
+            "en": "Decision 17, October 2025"
+          },
+          "name": "CarbonZero",
+          "shareholders": [
+            {
+              "name": "MAN Enterprise",
+              "percent": 88
+            },
+            {
+              "name": "Metrix",
+              "percent": 12
+            }
+          ],
+          "source": "decision17"
+        }
+      ],
+      "cabinetApproval": {
+        "ar": "القرار 17، 9/10/2025",
+        "en": "Decision 17, 9 Oct 2025"
+      },
+      "newContract": {
+        "ar": "أُعلن في 18 كانون الأول 2026",
+        "en": "Announced 18 December 2026"
+      },
+      "transferPrice": {
+        "ar": "180 ألف دولار لخروج Arina Energy",
+        "en": "USD 180,000 for the exit of Arina Energy"
+      },
+      "site": null,
+      "note": {
+        "ar": "ربط CarbonZero برخصة Sibline استنتاج من تطابق المساهمين والمنطقة. بيان الوزارة لا يسمّي الرخصة الأصلية. وMetrix تابعة لـMAN Enterprise بحسب BusinessNews.",
+        "en": "Linking CarbonZero to the Sibline licence is our inference: same shareholders, same region. The ministry does not name the original licence. BusinessNews describes Metrix as a subsidiary of MAN Enterprise."
+      },
+      "sources": [
+        "lcec",
+        "alSifr",
+        "decision17",
+        "carbonZeroStatement",
+        "businessNews"
+      ]
+    },
+    {
+      "id": 3,
+      "originalName": "E/ONE",
+      "currentHolder": "EONE SAL",
+      "region": "mount-lebanon",
+      "status": "new-contract",
+      "ownerChangedIn": 2026,
+      "newContractIn": 2026,
+      "ownershipSteps": [
+        {
+          "when": {
+            "ar": "الأصل",
+            "en": "Original"
+          },
+          "name": "E/ONE",
+          "shareholders": [
+            {
+              "name": "Saifi Modern",
+              "percent": 63.97
+            },
+            {
+              "name": "Relayon Solar",
+              "percent": 11.01
+            },
+            {
+              "name": "E&G Engineering",
+              "percent": 10.01
+            },
+            {
+              "name": "Grit Holding",
+              "percent": 10.01
+            },
+            {
+              "name": "DIC",
+              "percent": 5
+            }
+          ]
+        },
+        {
+          "when": {
+            "ar": "طلب كانون الأول 2025",
+            "en": "Request of December 2025"
+          },
+          "name": "E/ONE",
+          "shareholders": [
+            {
+              "name": "Grit Holding",
+              "percent": 95
+            },
+            {
+              "name": "Pierre Dammous",
+              "percent": 5
+            }
+          ]
+        },
+        {
+          "when": {
+            "ar": "القرار 3، حزيران 2026",
+            "en": "Decision 3, June 2026"
+          },
+          "name": "EONE SAL",
+          "shareholders": [
+            {
+              "name": "TwinCore Holding",
+              "percent": 47.5
+            },
+            {
+              "name": "Grit Holding",
+              "percent": 47.5
+            },
+            {
+              "name": "Pierre Dammous",
+              "percent": 5
+            }
+          ],
+          "source": "decision3"
+        }
+      ],
+      "cabinetApproval": {
+        "ar": "القرار 3، 4/6/2026",
+        "en": "Decision 3, 4 Jun 2026"
+      },
+      "newContract": {
+        "ar": "8 تشرين الأول 2026",
+        "en": "8 October 2026"
+      },
+      "transferPrice": null,
+      "site": null,
+      "sources": [
+        "lcec",
+        "decision3",
+        "almodonOct2026"
+      ]
+    },
+    {
+      "id": 4,
+      "originalName": "Kfifane-Phoenix",
+      "currentHolder": "Merit Invest (CMA CGM)",
+      "region": "north",
+      "status": "under-construction",
+      "ownerChangedIn": 2024,
+      "newContractIn": 2025,
+      "ownershipSteps": [
+        {
+          "when": {
+            "ar": "2022",
+            "en": "2022"
+          },
+          "name": "Kfifane-Phoenix"
+        },
+        {
+          "when": {
+            "ar": "القرار 20، شباط 2024",
+            "en": "Decision 20, February 2024"
+          },
+          "name": "Merit Invest (CMA CGM)",
+          "officialTextMissing": true
+        }
+      ],
+      "cabinetApproval": {
+        "ar": "القرار 20، 10/2/2024. نصه غير متوافر، ويؤكده القرار 35",
+        "en": "Decision 20, 10 Feb 2024. Text not found, confirmed by Decision 35"
+      },
+      "newContract": {
+        "ar": "23 أيلول 2025",
+        "en": "23 September 2025"
+      },
+      "transferPrice": null,
+      "site": {
+        "ar": "بينو، عكار. بدأت الأشغال في 4 كانون الأول 2026",
+        "en": "Bino, Akkar. Work began on 4 December 2026"
+      },
+      "note": {
+        "ar": "ربط محطة بينو بهذه الرخصة استنتاج: هي رخصة Merit Invest الوحيدة في الشمال وعكار.",
+        "en": "Linking the Bino plant to this licence is our inference: it is the only one Merit Invest holds in the North and Akkar."
+      },
+      "sources": [
+        "lcec",
+        "decision35",
+        "dailyBeirut",
+        "lorientDec2026"
+      ]
+    },
+    {
+      "id": 5,
+      "originalName": "ELECT-STC-SOLISTIS",
+      "currentHolder": "ELECT-STC-ECOSYS",
+      "region": "north",
+      "status": "approved-only",
+      "ownerChangedIn": 2026,
+      "originalShareholders": [
+        "ELECT",
+        "STC"
+      ],
+      "ownershipSteps": [
+        {
+          "when": {
+            "ar": "2022",
+            "en": "2022"
+          },
+          "name": "ELECT-STC-SOLISTIS",
+          "sharesNotPublished": true
+        },
+        {
+          "when": {
+            "ar": "القرار 16، شباط 2026",
+            "en": "Decision 16, February 2026"
+          },
+          "name": {
+            "ar": "من دون SOLISTIS",
+            "en": "Without SOLISTIS"
+          },
+          "shareholders": [
+            {
+              "name": "ELECT",
+              "percent": 68
+            },
+            {
+              "name": {
+                "ar": "جورج الغزال معوض",
+                "en": "George El Ghazal Mouawad"
+              },
+              "percent": 15
+            },
+            {
+              "name": "ECOSYS",
+              "percent": 10
+            },
+            {
+              "name": "STC",
+              "percent": 7
+            }
+          ],
+          "source": "decision16"
+        }
+      ],
+      "cabinetApproval": {
+        "ar": "القرار 16، 6/2/2026",
+        "en": "Decision 16, 6 Feb 2026"
+      },
+      "newContract": {
+        "ar": "لم يُعلن أي عقد",
+        "en": "No contract announced"
+      },
+      "newContractMissing": true,
+      "transferPrice": null,
+      "site": null,
+      "sources": [
+        "lcec",
+        "decision16"
+      ]
+    },
+    {
+      "id": 6,
+      "originalName": "Dawtec-Looop-Staunch",
+      "currentHolder": "Merit Invest (CMA CGM)",
+      "region": "bekaa",
+      "status": "new-contract",
+      "ownerChangedIn": 2024,
+      "newContractIn": 2025,
+      "ownershipSteps": [
+        {
+          "when": {
+            "ar": "2022",
+            "en": "2022"
+          },
+          "name": "Dawtec-Looop-Staunch"
+        },
+        {
+          "when": {
+            "ar": "2024",
+            "en": "2024"
+          },
+          "name": "Merit Invest (CMA CGM)",
+          "officialTextMissing": true
+        }
+      ],
+      "cabinetApproval": {
+        "ar": "نص الموافقة غير متوافر. الانتقال موثّق صحفياً",
+        "en": "Approval text not found. The transfer is documented by media"
+      },
+      "cabinetApprovalMissing": true,
+      "newContract": {
+        "ar": "23 أيلول 2025",
+        "en": "23 September 2025"
+      },
+      "transferPrice": {
+        "ar": "380 ألف دولار",
+        "en": "USD 380,000"
+      },
+      "site": {
+        "ar": "التويتي بحسب العربي الجديد. وكانت المجموعة لا تزال تبحث عن موقع في أيلول 2025",
+        "en": "Tweiti, according to Al-Araby Al-Jadeed. The group was still seeking a site in September 2025"
+      },
+      "sources": [
+        "lcec",
+        "alSifr",
+        "alAraby",
+        "lorientSep2025",
+        "enmaeya"
+      ]
+    },
+    {
+      "id": 7,
+      "originalName": "Ecosys-Kaco",
+      "currentHolder": "Innovative Group",
+      "region": "bekaa",
+      "status": "media-only",
+      "ownerChangedIn": 2024,
+      "ownershipSteps": [
+        {
+          "when": {
+            "ar": "2022",
+            "en": "2022"
+          },
+          "name": "Midware-Ecosys-Kaco"
+        },
+        {
+          "when": {
+            "ar": "كانون الأول 2024",
+            "en": "December 2024"
+          },
+          "name": "Innovative Group",
+          "officialTextMissing": true
+        }
+      ],
+      "cabinetApproval": {
+        "ar": "نص الموافقة غير متوافر، والأرجح أنه القرار 18/2024",
+        "en": "Approval text not found, probably Decision 18/2024"
+      },
+      "cabinetApprovalMissing": true,
+      "newContract": {
+        "ar": "لم يُعلن أي عقد",
+        "en": "No contract announced"
+      },
+      "newContractMissing": true,
+      "transferPrice": null,
+      "site": null,
+      "note": {
+        "ar": "يقول «صفر» إن أصحاب Innovative Group يصعب تحديدهم. ولم نجد إفادة تجارية تثبت هويتها القانونية.",
+        "en": "Al Sifr says the owners of Innovative Group are hard to identify. We found no register extract that proves its legal identity."
+      },
+      "sources": [
+        "lcec",
+        "alSifr"
+      ]
+    },
+    {
+      "id": 8,
+      "originalName": "Labwe Solar",
+      "currentHolder": "Labwe Solar",
+      "region": "bekaa",
+      "status": "no-information",
+      "ownershipSteps": [
+        {
+          "when": {
+            "ar": "2022",
+            "en": "2022"
+          },
+          "name": "Labwe Solar",
+          "sharesNotPublished": true
+        }
+      ],
+      "cabinetApproval": {
+        "ar": "لا قرار معروفاً",
+        "en": "No known decision"
+      },
+      "newContract": {
+        "ar": "لم يُعلن أي عقد جديد",
+        "en": "No new contract announced"
+      },
+      "newContractMissing": true,
+      "transferPrice": null,
+      "site": null,
+      "sources": [
+        "lcec"
+      ]
+    },
+    {
+      "id": 9,
+      "originalName": "RIMAT 15",
+      "currentHolder": "PrimeSouth",
+      "region": "south",
+      "status": "new-contract",
+      "ownerChangedIn": 2025,
+      "newContractIn": 2025,
+      "ownershipSteps": [
+        {
+          "when": {
+            "ar": "2022",
+            "en": "2022"
+          },
+          "name": "RIMAT 15"
+        },
+        {
+          "when": {
+            "ar": "القرار 17، تشرين الأول 2025",
+            "en": "Decision 17, October 2025"
+          },
+          "name": "PrimeSouth",
+          "source": "decision17"
+        }
+      ],
+      "cabinetApproval": {
+        "ar": "القرار 17، 9/10/2025",
+        "en": "Decision 17, 9 Oct 2025"
+      },
+      "newContract": {
+        "ar": "25 تشرين الثاني 2025",
+        "en": "25 November 2025"
+      },
+      "transferPrice": null,
+      "site": null,
+      "note": {
+        "ar": "تشغّل PrimeSouth أيضاً معملي دير عمار والزهراني.",
+        "en": "PrimeSouth also operates the Deir Ammar and Zahrani power plants."
+      },
+      "sources": [
+        "lcec",
+        "decision17",
+        "alSifr",
+        "almodonNov2025"
+      ]
+    },
+    {
+      "id": 10,
+      "originalName": "South Power",
+      "currentHolder": "South Power",
+      "region": "south",
+      "status": "no-information",
+      "ownershipSteps": [
+        {
+          "when": {
+            "ar": "2022",
+            "en": "2022"
+          },
+          "name": "South Power",
+          "sharesNotPublished": true
+        }
+      ],
+      "cabinetApproval": {
+        "ar": "لا قرار معروفاً",
+        "en": "No known decision"
+      },
+      "newContract": {
+        "ar": "لم يُعلن أي عقد جديد",
+        "en": "No new contract announced"
+      },
+      "newContractMissing": true,
+      "transferPrice": null,
+      "site": null,
+      "sources": [
+        "lcec"
+      ]
+    },
+    {
+      "id": 11,
+      "originalName": "GDS-ET-Nabatiyeh",
+      "currentHolder": "GDS-ET-Nabatiyeh",
+      "region": "south",
+      "status": "no-information",
+      "ownershipSteps": [
+        {
+          "when": {
+            "ar": "2022",
+            "en": "2022"
+          },
+          "name": "GDS-ET-Nabatiyeh",
+          "sharesNotPublished": true
+        }
+      ],
+      "cabinetApproval": {
+        "ar": "لا قرار معروفاً",
+        "en": "No known decision"
+      },
+      "newContract": {
+        "ar": "لم يُعلن أي عقد جديد",
+        "en": "No new contract announced"
+      },
+      "newContractMissing": true,
+      "transferPrice": null,
+      "site": null,
+      "sources": [
+        "lcec"
+      ]
+    }
+  ]
+}

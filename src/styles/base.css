@@ -1,0 +1,153 @@
+/* Design tokens, page defaults, and the few classes shared by many components. */
+
+:root {
+  color-scheme: only light;
+
+  --navy: #1e3a5f;
+  --accent: #0c9fc1;
+  --accent-light: #5bb2c6;
+  --accent-deep: #0a7f9c;
+  --accent-soft: #e8f4f8;
+  --accent-gradient: linear-gradient(135deg, var(--accent), var(--accent-light));
+  --accent-gradient-deep: linear-gradient(135deg, var(--accent-deep), var(--accent));
+  --accent-glow: 0 4px 12px rgb(12 159 193 / 0.14);
+  --accent-glow-hover: 0 8px 24px rgb(12 159 193 / 0.15);
+
+  --tint: #f8fbfc;
+  --ink: #1e3a5f;
+  --body: #475569;
+  --muted: #64748b;
+  --line: #eef2f6;
+  --line-strong: #e3ebf1;
+  --shadow: 0 1px 2px rgb(16 24 40 / 0.04);
+
+  --green: #57b384;
+  --purple: #9a89cf;
+  --orange: #f59e0b;
+  --orange-ink: #8f5a00;
+  --orange-soft: #fef4e0;
+  --red: #df8080;
+  --red-ink: #b34b4b;
+  --red-soft: #fdeeee;
+}
+
+* {
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+html {
+  scrollbar-gutter: stable;
+  background: #fff;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background: #fff;
+  color: var(--ink);
+  font:
+    16px/1.6 Cairo,
+    Tajawal,
+    system-ui,
+    sans-serif;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--ink);
+  font-weight: 800;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+[lang='ar'] :is(h1, h2, h3) {
+  line-height: 1.35;
+}
+
+button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+a {
+  color: var(--accent-deep);
+}
+
+svg {
+  direction: ltr;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding-inline: 20px;
+}
+
+/* The parts above the section menu */
+.intro-section {
+  padding-block: 36px 8px;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 6px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent-gradient-deep);
+  box-shadow: var(--accent-glow);
+  color: #fff;
+  font-size: 14.5px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.button:hover {
+  filter: brightness(0.94);
+}
+
+@media (max-width: 640px) {
+  .container {
+    padding-inline: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

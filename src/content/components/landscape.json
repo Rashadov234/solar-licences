@@ -1,0 +1,16 @@
+{
+  "label": { "ar": "مشهد يمثل الرخص الإحدى عشرة", "en": "Illustration of the 11 licences" },
+  "legend": [
+    { "swatch": "planned", "label": { "ar": "محطة مخططة", "en": "Planned plant" } },
+    { "swatch": "licensed", "label": { "ar": "رخصة مُنحت", "en": "Licence granted" } },
+    {
+      "swatch": "new-owner",
+      "label": { "ar": "تبدّل أصحابها أو حصصهم", "en": "Owners or shares changed" }
+    },
+    {
+      "swatch": "new-contract",
+      "label": { "ar": "عقد جديد، بلا بناء بعد", "en": "New contract, nothing built yet" }
+    },
+    { "swatch": "under-construction", "label": { "ar": "قيد البناء", "en": "Under construction" } }
+  ]
+}

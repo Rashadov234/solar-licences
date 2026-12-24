@@ -1,0 +1,44 @@
+.section-nav {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  margin-top: 44px;
+  border-block: 1px solid var(--line);
+  background: #fffffff2;
+  box-shadow: 0 3px 14px rgb(16 24 40 / 0.06);
+  backdrop-filter: blur(10px);
+}
+
+.section-nav-links {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  padding-block: 7px;
+  scrollbar-width: none;
+}
+
+.section-nav-link {
+  display: flex;
+  flex: none;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 15px;
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.section-nav-link:hover {
+  background: var(--accent-soft);
+}
+
+.section-nav-link[aria-current] {
+  background: var(--accent-gradient-deep);
+  color: #fff;
+}
+
+.section-nav-legend {
+  padding-top: 20px;
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "timeline",
+    "label": {
+      "ar": "التسلسل الزمني",
+      "en": "Timeline"
+    }
+  },
+  {
+    "id": "names",
+    "label": {
+      "ar": "تبدّل الأسماء",
+      "en": "Name changes"
+    }
+  },
+  {
+    "id": "decisions",
+    "label": {
+      "ar": "القرارات",
+      "en": "Decisions"
+    }
+  },
+  {
+    "id": "map",
+    "label": {
+      "ar": "الخريطة والقدرة",
+      "en": "Map and capacity"
+    }
+  },
+  {
+    "id": "transfer",
+    "label": {
+      "ar": "كيف تنتقل الرخصة",
+      "en": "How a licence moves"
+    }
+  },
+  {
+    "id": "money",
+    "label": {
+      "ar": "المال",
+      "en": "Money"
+    }
+  },
+  {
+    "id": "missing",
+    "label": {
+      "ar": "الوثائق الناقصة",
+      "en": "Missing documents"
+    }
+  },
+  {
+    "id": "sources",
+    "label": {
+      "ar": "المصادر",
+      "en": "Sources"
+    }
+  }
+]

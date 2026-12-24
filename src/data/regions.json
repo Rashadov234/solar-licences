@@ -1,0 +1,30 @@
+{
+  "mount-lebanon": {
+    "name": {
+      "ar": "جبل لبنان",
+      "en": "Mount Lebanon"
+    },
+    "pricePerKwh": "6.27"
+  },
+  "north": {
+    "name": {
+      "ar": "الشمال وعكار",
+      "en": "North and Akkar"
+    },
+    "pricePerKwh": "6.27"
+  },
+  "bekaa": {
+    "name": {
+      "ar": "البقاع وبعلبك الهرمل",
+      "en": "Bekaa and Baalbek-Hermel"
+    },
+    "pricePerKwh": "5.70"
+  },
+  "south": {
+    "name": {
+      "ar": "الجنوب والنبطية",
+      "en": "South and Nabatieh"
+    },
+    "pricePerKwh": "6.27"
+  }
+}

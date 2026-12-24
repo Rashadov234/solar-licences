@@ -1,0 +1,5 @@
+{
+  "official": { "ar": "مصدر رسمي", "en": "Official source" },
+  "media": { "ar": "إعلام أو جهة أخرى", "en": "Media or third party" },
+  "missing": { "ar": "وثيقة لم نجدها", "en": "Document not found" }
+}

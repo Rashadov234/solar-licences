@@ -1,0 +1,20 @@
+{
+  "decision": { "ar": "القرار", "en": "Decision" },
+  "close": { "ar": "إغلاق", "en": "Close" },
+  "originalPdf": { "ar": "ملف PDF الأصلي", "en": "Original PDF" },
+  "statement": {
+    "title": {
+      "ar": "من بيان جلسة 12 أيار 2022",
+      "en": "From the 12 May 2022 Cabinet press statement"
+    },
+    "note": {
+      "ar": "كلام الوزير وليد فياض. هذا بيان صحفي، وليس نص القرار 34.",
+      "en": "Minister Walid Fayad speaking. This is a press statement, not the text of Decision 34."
+    },
+    "quotes": [
+      "«وقد اصدرنا، عبر موافقة مجلس الوزراء، 11 ترخيصا لها، على ان تقوم كل شركة ببناء محطة للطاقة الشمسية بسعة 15 ميغاواط. كما وانه لدى هذه الشركات فترة سنة للبحث وإيجاد أساليب التمويل اللازمة.»",
+      "«وكان هناك شركة لم ترغب بالالتزام بالضمانة المطلوبة، فتم استبعادها، فبقي العدد 11.»"
+    ],
+    "translation": "Our translation: “Through the Cabinet's approval, we issued 11 licences, with each company to build a 15-megawatt solar plant. The companies also have one year to find the necessary financing.” “One company did not want to commit to the required guarantee, so it was excluded, leaving 11.”"
+  }
+}

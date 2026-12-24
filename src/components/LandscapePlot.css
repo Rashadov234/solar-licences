@@ -1,0 +1,93 @@
+.plot {
+  outline-offset: -2px;
+  cursor: pointer;
+}
+
+/* Planned plant: dashed panels, no sign */
+.plot-panel {
+  fill: #fff8;
+  stroke: #7b8fa6;
+  stroke-dasharray: 4 3;
+  stroke-width: 1.4;
+  transition: fill 0.5s;
+}
+
+.plot-panel-grid {
+  stroke: none;
+}
+
+.plot-sign {
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.plot-sign-board {
+  fill: #fff;
+  stroke: var(--navy);
+  stroke-width: 1.6;
+  transition: fill 0.5s;
+}
+
+.plot-sign-number {
+  fill: var(--navy);
+  font:
+    800 15px Cairo,
+    sans-serif;
+  text-anchor: middle;
+}
+
+.plot-crane {
+  opacity: 0;
+  transition: opacity 0.6s;
+}
+
+.plot-crane-load {
+  animation: plot-crane-load-move 7s ease-in-out infinite;
+}
+
+@keyframes plot-crane-load-move {
+  50% {
+    transform: translateX(26px);
+  }
+}
+
+/* Licence granted: the sign appears */
+.plot--licensed .plot-sign {
+  opacity: 1;
+}
+
+/* Owners or shares changed: teal sign */
+.plot--new-owner .plot-sign-board {
+  fill: var(--accent-deep);
+  stroke: var(--accent-deep);
+}
+
+.plot--new-owner .plot-sign-number {
+  fill: #fff;
+}
+
+/* New contract: light blue panels */
+.plot--new-contract .plot-panel {
+  fill: #bfe3ec;
+  stroke: var(--accent-deep);
+  stroke-dasharray: none;
+}
+
+/* Under construction: solid panels and a crane */
+.plot--under-construction .plot-panel {
+  fill: var(--navy);
+  stroke: #fff;
+}
+
+.plot--under-construction .plot-panel-grid {
+  stroke: #6f9cc4;
+  stroke-width: 1;
+}
+
+.plot--under-construction .plot-crane {
+  opacity: 1;
+}
+
+.plot:hover .plot-sign-board {
+  stroke: var(--orange);
+}
