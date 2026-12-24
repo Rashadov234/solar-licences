@@ -3,7 +3,6 @@ import { LanguageProvider } from './context/LanguageContext.jsx';
 import { SelectedLicenceProvider } from './context/SelectedLicenceContext.jsx';
 import { DocumentViewerProvider } from './context/DocumentViewerContext.jsx';
 import TopStrip from './components/TopStrip.jsx';
-import SourceLegend from './components/SourceLegend.jsx';
 import Footer from './components/Footer.jsx';
 import SectionPage, { subPageTitle } from './pages/SectionPage.jsx';
 import Hero from './sections/Hero.jsx';
@@ -27,15 +26,6 @@ const SECTION_COMPONENTS = {
   missing: MissingDocuments,
 };
 
-/** Explains the source dots, above the sections. */
-function PageLegend() {
-  return (
-    <div className="container page-legend">
-      <SourceLegend />
-    </div>
-  );
-}
-
 /** The main page, or a section's own page, chosen from the address. */
 export default function App() {
   const page = currentPage();
@@ -47,12 +37,12 @@ export default function App() {
           <TopStrip />
           {page ? (
             <>
-              <PageLegend />
               <main>
                 <SectionPage>
-                  {page.sections.map((sectionId) => {
+                  {/* The first section shows the source legend, above its content. */}
+                  {page.sections.map((sectionId, index) => {
                     const Section = SECTION_COMPONENTS[sectionId];
-                    return <Section key={sectionId} />;
+                    return <Section key={sectionId} showLegend={index === 0} />;
                   })}
                 </SectionPage>
               </main>
@@ -60,9 +50,8 @@ export default function App() {
           ) : (
             <main>
               <Hero />
-              <Funnel />
+              <Funnel showLegend />
               <KeyFigures />
-              <PageLegend />
               <Transfer />
               <Money />
               <Sources />

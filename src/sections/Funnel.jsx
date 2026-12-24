@@ -3,6 +3,7 @@ import FUNNEL_STAGES from '../data/funnel.json';
 import { LICENCE_COUNT } from '../licence-status.js';
 import { useLanguage } from '../context/LanguageContext.jsx';
 import SectionHeader from '../components/SectionHeader.jsx';
+import { FrameLegend } from '../components/SourceLegend.jsx';
 import SourceList from '../components/SourceList.jsx';
 import Translated from '../components/Translated.jsx';
 import './Funnel.css';
@@ -11,10 +12,11 @@ const DOTS_PER_ROW = 14;
 const DOT_SPACING = 10;
 
 /** From 265 replies in 2017 to zero plants today. One dot is drawn per company, licence or plant. */
-export default function Funnel() {
+export default function Funnel({ showLegend = false }) {
   return (
     <section className="container intro-section">
       <SectionHeader title={content.title} intro={content.intro} />
+      {showLegend && <FrameLegend />}
       <div className="funnel">
         {FUNNEL_STAGES.map((stage) => (
           <div key={stage.label.en} className="funnel-stage">

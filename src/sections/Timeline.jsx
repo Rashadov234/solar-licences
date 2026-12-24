@@ -5,6 +5,7 @@ import eventData from '../data/events.json';
 import { fill } from '../text.js';
 import { useLanguage } from '../context/LanguageContext.jsx';
 import Badge from '../components/Badge.jsx';
+import { FrameLegend } from '../components/SourceLegend.jsx';
 import FilterPills from '../components/FilterPills.jsx';
 import PageSection from '../components/PageSection.jsx';
 import SectionHeader from '../components/SectionHeader.jsx';
@@ -24,7 +25,8 @@ const FILTERS = [
   })),
 ];
 
-export default function Timeline() {
+/** showLegend: put the source legend above the events. */
+export default function Timeline({ showLegend = false }) {
   const [selectedType, setSelectedType] = useState(ALL_EVENTS);
   const visibleEvents = EVENTS.filter(
     (event) => selectedType === ALL_EVENTS || event.type === selectedType,
@@ -35,6 +37,7 @@ export default function Timeline() {
     <PageSection id="timeline">
       <SectionHeader title={content.title} intro={content.intro} />
       <FilterPills options={FILTERS} selectedId={selectedType} onSelect={setSelectedType} />
+      {showLegend && <FrameLegend />}
       <div className="timeline">
         {years.map((year) => (
           <TimelineYear

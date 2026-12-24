@@ -12,7 +12,11 @@
   gap: 7px;
 }
 
-/* The legend above the sections, where the section menu used to be. */
-.page-legend {
-  padding-top: 44px;
+/* Directly above a section's content: the content keeps no gap of its own above it. */
+.frame-legend {
+  margin: 18px 0 12px;
+}
+
+.frame-legend + * {
+  margin-top: 0;
 }

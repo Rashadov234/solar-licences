@@ -9,6 +9,7 @@ import LebanonMap from '../components/LebanonMap.jsx';
 import LicenceDetails from '../components/LicenceDetails.jsx';
 import PageSection from '../components/PageSection.jsx';
 import SectionHeader, { SectionSubtitle } from '../components/SectionHeader.jsx';
+import { FrameLegend } from '../components/SourceLegend.jsx';
 import SourceList from '../components/SourceList.jsx';
 import Tile, { TileGrid } from '../components/Tile.jsx';
 import Translated from '../components/Translated.jsx';
@@ -17,10 +18,12 @@ import './MapAndCapacity.css';
 const { licences: LICENCES } = licenceData;
 const { megawattsPerLicence: MEGAWATTS_PER_LICENCE } = programme;
 
-export default function MapAndCapacity() {
+/** showLegend: put the source legend above the map. */
+export default function MapAndCapacity({ showLegend = false }) {
   return (
     <PageSection id="map" isTinted>
       <SectionHeader title={content.title} intro={content.intro} />
+      {showLegend && <FrameLegend />}
       <div className="map-layout">
         <LebanonMap />
         <LicenceDetails />

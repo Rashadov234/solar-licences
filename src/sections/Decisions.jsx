@@ -6,6 +6,7 @@ import { fill } from '../text.js';
 import Arrow from '../components/Arrow.jsx';
 import PageSection from '../components/PageSection.jsx';
 import SectionHeader from '../components/SectionHeader.jsx';
+import { FrameLegend } from '../components/SourceLegend.jsx';
 import SourceList from '../components/SourceList.jsx';
 import Translated from '../components/Translated.jsx';
 import './Decisions.css';
@@ -15,10 +16,12 @@ const ALL_DECISIONS = [...decisionData.decisions, ...decisionData.missingDecisio
   (first, second) => new Date(first.date.en) - new Date(second.date.en),
 );
 
-export default function Decisions() {
+/** showLegend: put the source legend above the decisions. */
+export default function Decisions({ showLegend = false }) {
   return (
     <PageSection id="decisions">
       <SectionHeader title={content.title} intro={content.intro} />
+      {showLegend && <FrameLegend />}
       <div className="decisions">
         {ALL_DECISIONS.map((decision) =>
           decision.knownFrom ? (

@@ -1,7 +1,6 @@
 import content from '../content/sections/hero.json';
 import pages from '../data/pages.json';
 import { pageLabel } from '../navigation.js';
-import Logo from '../components/Logo.jsx';
 import Translated from '../components/Translated.jsx';
 import './Hero.css';
 
@@ -10,13 +9,9 @@ export default function Hero() {
     <div className="hero">
       <div className="container hero-inner">
         <div>
-          <Logo className="hero-logo" />
           <h1 className="hero-title">
             <Translated text={content.title} />
           </h1>
-          <p className="hero-intro">
-            <Translated text={content.intro} />
-          </p>
         </div>
         {/* Cards that open the sub pages. page: a path in data/pages.json. */}
         <div className="hero-shortcuts">

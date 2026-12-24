@@ -3,6 +3,15 @@ import Translated from './Translated.jsx';
 import './SourceList.css';
 import './SourceLegend.css';
 
+/** The legend placed by a section directly above its content, below its title and filters. */
+export function FrameLegend() {
+  return (
+    <div className="frame-legend">
+      <SourceLegend />
+    </div>
+  );
+}
+
 /** Explains the dots shown beside the sources. */
 export default function SourceLegend() {
   return (
