@@ -1,4 +1,5 @@
 import content from '../content/pages/section-page.json';
+import { useLanguage } from '../context/LanguageContext.jsx';
 import { pageLabel } from '../navigation.js';
 import { fill } from '../text.js';
 import Arrow from '../components/Arrow.jsx';
@@ -10,16 +11,34 @@ export function subPageTitle(page) {
   return fill(content.pageTitle, { section: pageLabel(page) });
 }
 
-/** A sub page: a link back to the main page, then its sections. */
-export default function SectionPage({ children }) {
+/**
+ * A sub page: a Back button and the breadcrumb trail, then its sections on a plain white page.
+ * Layout copied from the sub pages of lebanon-budget.vercel.app.
+ */
+export default function SectionPage({ page, children }) {
+  const { translate } = useLanguage();
+
   return (
     <>
-      <div className="container page-back">
-        <a className="page-back-link" href="/">
-          <Arrow isBack /> <Translated text={content.backToMain} />
+      <nav className="container crumbs" aria-label={translate(content.breadcrumb)}>
+        <a className="crumbs-back" href="/">
+          <span aria-hidden="true">
+            <Arrow isBack />
+          </span>{' '}
+          <Translated text={content.back} />
         </a>
-      </div>
-      {children}
+        <ol>
+          <li>
+            <a href="/">
+              <Translated text={content.home} />
+            </a>
+          </li>
+          <li aria-current="page">
+            <Translated text={pageLabel(page)} />
+          </li>
+        </ol>
+      </nav>
+      <main className="sub-page">{children}</main>
     </>
   );
 }

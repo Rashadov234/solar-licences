@@ -1,7 +1,116 @@
-.page-back {
+/* Sub pages. Values copied from the sub pages of lebanon-budget.vercel.app. */
+
+/* Back button and breadcrumb trail */
+
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
   padding-top: 20px;
 }
 
-.page-back-link {
+.crumbs-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 8px 20px;
+  border-radius: 12px;
+  background: var(--accent);
+  box-shadow: 0 4px 12px #0c9fc124;
+  color: #fff;
+  font-size: 15px;
   font-weight: 700;
+  text-decoration: none;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+.crumbs-back:hover,
+.crumbs-back:focus-visible {
+  background: var(--accent-deep);
+  transform: translateY(-1px);
+}
+
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  font-size: 15px;
+  font-weight: 700;
+  list-style: none;
+}
+
+.crumbs li + li::before {
+  content: '›';
+  margin: 0 10px;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+[dir='rtl'] .crumbs li + li::before {
+  content: '‹';
+}
+
+.crumbs a:not(.crumbs-back) {
+  color: var(--accent-deep);
+  text-decoration: none;
+}
+
+.crumbs a:not(.crumbs-back):hover {
+  text-decoration: underline;
+}
+
+.crumbs [aria-current='page'] {
+  color: var(--ink);
+}
+
+@media (max-width: 560px) {
+  .crumbs ol {
+    display: block;
+    line-height: 1.5;
+  }
+
+  .crumbs li {
+    display: inline;
+  }
+}
+
+/* The sections: plain white, no tinted bands */
+
+.sub-page {
+  padding-bottom: 64px;
+}
+
+.sub-page .page-section {
+  padding-block: 64px 8px;
+  border: 0;
+  background: none;
+}
+
+.sub-page > .page-section:first-child {
+  padding-top: 40px;
+}
+
+.sub-page .section-title {
+  padding-inline-start: 16px;
+  font-size: clamp(24px, 3.2vw, 34px);
+  line-height: 1.18;
+}
+
+.sub-page .section-title::before {
+  top: 0.12em;
+  bottom: 0.12em;
+  background: var(--accent-gradient);
+}
+
+.sub-page .section-intro {
+  max-width: 70ch;
+  margin: 10px 0 0;
+  color: var(--ink);
+  font-size: 16.5px;
 }

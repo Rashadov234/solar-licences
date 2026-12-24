@@ -37,17 +37,13 @@ export default function App() {
         <DocumentViewerProvider>
           <TopStrip />
           {page ? (
-            <>
-              <main>
-                <SectionPage>
-                  {/* The first section shows the source legend, above its content. */}
-                  {page.sections.map((sectionId, index) => {
-                    const Section = SECTION_COMPONENTS[sectionId];
-                    return <Section key={sectionId} showLegend={index === 0} />;
-                  })}
-                </SectionPage>
-              </main>
-            </>
+            <SectionPage page={page}>
+              {/* The first section shows the source legend, above its content. */}
+              {page.sections.map((sectionId, index) => {
+                const Section = SECTION_COMPONENTS[sectionId];
+                return <Section key={sectionId} showLegend={index === 0} />;
+              })}
+            </SectionPage>
           ) : (
             <main>
               <Hero />

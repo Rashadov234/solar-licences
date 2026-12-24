@@ -3,5 +3,16 @@
     "ar": "{section} · رخص الطاقة الشمسية في لبنان",
     "en": "{section} · Lebanon's solar licences"
   },
-  "backToMain": { "ar": "العودة إلى الصفحة الرئيسية", "en": "Back to the main page" }
+  "back": {
+    "ar": "رجوع",
+    "en": "Back"
+  },
+  "breadcrumb": {
+    "ar": "مسار التنقل",
+    "en": "Breadcrumb"
+  },
+  "home": {
+    "ar": "رخص الطاقة الشمسية في لبنان",
+    "en": "Lebanon's solar licences"
+  }
 }
