@@ -13,11 +13,7 @@
       "destination": "/index.html"
     },
     {
-      "source": "/decisions",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/missing",
+      "source": "/documents",
       "destination": "/index.html"
     }
   ]

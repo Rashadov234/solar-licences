@@ -1,6 +1,6 @@
 import content from '../content/sections/hero.json';
-import { getSectionLabel } from '../text.js';
-import { sectionHref } from '../navigation.js';
+import pages from '../data/pages.json';
+import { pageLabel } from '../navigation.js';
 import Logo from '../components/Logo.jsx';
 import Translated from '../components/Translated.jsx';
 import './Hero.css';
@@ -18,18 +18,18 @@ export default function Hero() {
             <Translated text={content.intro} />
           </p>
         </div>
-        {/* Cards that jump to the three main sections. */}
+        {/* Cards that open the sub pages. page: a path in data/pages.json. */}
         <div className="hero-shortcuts">
           {content.shortcuts.map((shortcut) => (
             <a
-              key={shortcut.sectionId}
+              key={shortcut.page}
               className="shortcut-card"
-              href={sectionHref(shortcut.sectionId)}
+              href={shortcut.page}
               style={{ '--card-color': shortcut.color }}
             >
               <span>
                 <b className="shortcut-title">
-                  <Translated text={getSectionLabel(shortcut.sectionId)} />
+                  <Translated text={pageLabel(pages.find(({ path }) => path === shortcut.page))} />
                 </b>
                 <small className="shortcut-caption">
                   <Translated text={shortcut.caption} />

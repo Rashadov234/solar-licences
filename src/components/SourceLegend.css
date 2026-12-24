@@ -11,3 +11,8 @@
   align-items: center;
   gap: 7px;
 }
+
+/* The legend above the sections, where the section menu used to be. */
+.page-legend {
+  padding-top: 44px;
+}

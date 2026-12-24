@@ -4,32 +4,28 @@
     "label": {
       "ar": "التسلسل الزمني",
       "en": "Timeline"
-    },
-    "page": "/timeline"
+    }
   },
   {
     "id": "names",
     "label": {
       "ar": "تبدّل الأسماء",
       "en": "Name changes"
-    },
-    "page": "/names"
+    }
   },
   {
     "id": "decisions",
     "label": {
       "ar": "القرارات",
       "en": "Decisions"
-    },
-    "page": "/decisions"
+    }
   },
   {
     "id": "map",
     "label": {
       "ar": "الخريطة والقدرة",
       "en": "Map and capacity"
-    },
-    "page": "/map"
+    }
   },
   {
     "id": "transfer",
@@ -50,8 +46,7 @@
     "label": {
       "ar": "الوثائق الناقصة",
       "en": "Missing documents"
-    },
-    "page": "/missing"
+    }
   },
   {
     "id": "sources",

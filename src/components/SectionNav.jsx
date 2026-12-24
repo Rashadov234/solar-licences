@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { useLanguage } from '../context/LanguageContext.jsx';
 import { useActiveSection } from '../hooks/useActiveSection.js';
-import { currentPageSection, sectionHref } from '../navigation.js';
+import { currentPage, sectionHref } from '../navigation.js';
 import content from '../content/components/section-nav.json';
 import SECTIONS from '../data/sections.json';
 import SourceLegend from './SourceLegend.jsx';
@@ -13,7 +13,7 @@ export default function SectionNav() {
   const { translate } = useLanguage();
   const observedSectionId = useActiveSection(SECTIONS);
   // On a section's own page, that section stays highlighted.
-  const activeSectionId = currentPageSection()?.id ?? observedSectionId;
+  const activeSectionId = currentPage()?.sections[0] ?? observedSectionId;
   const linksRef = useRef(null);
 
   // On small screens the menu scrolls sideways, so keep the active link centred.

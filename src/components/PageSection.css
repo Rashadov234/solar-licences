@@ -1,6 +1,6 @@
 .page-section {
   padding-block: 52px;
-  scroll-margin-top: 58px; /* height of the sticky menu */
+  scroll-margin-top: 16px;
 }
 
 .page-section--tinted {

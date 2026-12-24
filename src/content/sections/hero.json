@@ -7,15 +7,21 @@
     "ar": "بدأ المشروع عام 2017 بمئات الشركات. بعد تسع سنوات، تبدّل أصحاب معظم الرخص، وبدأ بناء محطة واحدة. هذه القصة من البداية حتى 23 كانون الأول 2026.",
     "en": "The project began in 2017 with hundreds of companies. Nine years later, most licences have changed owners or shareholders and one plant is being built. This is the full story up to 23 December 2026."
   },
-  "goToSection": { "ar": "انتقل إلى القسم", "en": "Go to section" },
+  "goToSection": {
+    "ar": "انتقل إلى القسم",
+    "en": "Go to section"
+  },
   "shortcuts": [
     {
-      "sectionId": "timeline",
+      "page": "/timeline",
       "color": "var(--green)",
-      "caption": { "ar": "23 حدثاً · من 2017 إلى 2026", "en": "23 events · 2017 to 2026" }
+      "caption": {
+        "ar": "23 حدثاً · من 2017 إلى 2026",
+        "en": "23 events · 2017 to 2026"
+      }
     },
     {
-      "sectionId": "names",
+      "page": "/names",
       "color": "var(--purple)",
       "caption": {
         "ar": "8 من 11 · رخص تبدّل أصحابها أو حصصهم",
@@ -23,11 +29,19 @@
       }
     },
     {
-      "sectionId": "map",
+      "page": "/map",
       "color": "var(--orange)",
       "caption": {
         "ar": "165 ميغاواط · 11 رخصة في أربع مناطق",
         "en": "165 MW · 11 licences in four regions"
+      }
+    },
+    {
+      "page": "/documents",
+      "color": "var(--red)",
+      "caption": {
+        "ar": "10 قرارات، 4 منها لم نجد نصها · والوثائق الناقصة",
+        "en": "10 decisions, 4 not found · and the missing documents"
       }
     }
   ]

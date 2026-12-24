@@ -1,0 +1,31 @@
+[
+  {
+    "path": "/timeline",
+    "sections": [
+      "timeline"
+    ]
+  },
+  {
+    "path": "/names",
+    "sections": [
+      "names"
+    ]
+  },
+  {
+    "path": "/map",
+    "sections": [
+      "map"
+    ]
+  },
+  {
+    "path": "/documents",
+    "label": {
+      "ar": "القرارات والوثائق الناقصة",
+      "en": "Decisions and missing documents"
+    },
+    "sections": [
+      "decisions",
+      "missing"
+    ]
+  }
+]
